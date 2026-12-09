@@ -1,0 +1,2714 @@
+[
+  {
+    "item_id": "item_001",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Je sais"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le capitaine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le coffret"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le tiroir secret de la bibliothèque de le château ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Je sais"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le capitaine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le coffret"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le tiroir secret de la bibliothèque de le château ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Je sais"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le capitaine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le tiroir secret de la bibliothèque de le château ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Je sais"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le capitaine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le tiroir secret de la bibliothèque de le château ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_002",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Il a confié"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "l' abbé"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait brûlé"
+        },
+        {
+          "region_id": "np2",
+          "text": "la lettre"
+        },
+        {
+          "region_id": "prep",
+          "text": "près de le confessionnal de la chapelle de les Carmes ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Il a confié"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "l' abbé"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait brûlé"
+        },
+        {
+          "region_id": "np2",
+          "text": "la lettre"
+        },
+        {
+          "region_id": "prep",
+          "text": "près de le confessionnal de la chapelle de les Carmes ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Il a confié"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "l' abbé"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait brûlé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "près de le confessionnal de la chapelle de les Carmes ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Il a confié"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "l' abbé"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait brûlé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "près de le confessionnal de la chapelle de les Carmes ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_003",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le baron a avoué"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le prévôt"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "la dague"
+        },
+        {
+          "region_id": "prep",
+          "text": "sous la pierre branlante de le vieux cloître ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le baron a avoué"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le prévôt"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "la dague"
+        },
+        {
+          "region_id": "prep",
+          "text": "sous la pierre branlante de le vieux cloître ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le baron a avoué"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le prévôt"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sous la pierre branlante de le vieux cloître ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le baron a avoué"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le prévôt"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sous la pierre branlante de le vieux cloître ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_004",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La duchesse a appris"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le confesseur"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait volé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le manuscrit"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière le rideau pourpre de le cabinet royal ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La duchesse a appris"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le confesseur"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait volé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le manuscrit"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière le rideau pourpre de le cabinet royal ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La duchesse a appris"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le confesseur"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait volé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière le rideau pourpre de le cabinet royal ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La duchesse a appris"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le confesseur"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait volé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière le rideau pourpre de le cabinet royal ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_005",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le chevalier a murmuré"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le marquis"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le plan"
+        },
+        {
+          "region_id": "prep",
+          "text": "entre les feuillets jaunis de le grimoire interdit ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le chevalier a murmuré"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le marquis"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le plan"
+        },
+        {
+          "region_id": "prep",
+          "text": "entre les feuillets jaunis de le grimoire interdit ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le chevalier a murmuré"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le marquis"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "entre les feuillets jaunis de le grimoire interdit ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le chevalier a murmuré"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le marquis"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "entre les feuillets jaunis de le grimoire interdit ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_006",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le sénéchal a raconté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "la servante"
+        },
+        {
+          "region_id": "verb",
+          "text": "a trouvé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le collier"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le coffret sculpté de la chambre de la reine ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le sénéchal a raconté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "la servante"
+        },
+        {
+          "region_id": "verb",
+          "text": "a trouvé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le collier"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le coffret sculpté de la chambre de la reine ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le sénéchal a raconté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "la servante"
+        },
+        {
+          "region_id": "verb",
+          "text": "a trouvé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le coffret sculpté de la chambre de la reine ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le sénéchal a raconté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "la servante"
+        },
+        {
+          "region_id": "verb",
+          "text": "a trouvé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le coffret sculpté de la chambre de la reine ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_007",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La comtesse a dit"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "la relique"
+        },
+        {
+          "region_id": "prep",
+          "text": "sous la dalle fendue de le sanctuaire oublié ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La comtesse a dit"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "la relique"
+        },
+        {
+          "region_id": "prep",
+          "text": "sous la dalle fendue de le sanctuaire oublié ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La comtesse a dit"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sous la dalle fendue de le sanctuaire oublié ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La comtesse a dit"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sous la dalle fendue de le sanctuaire oublié ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_008",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le maître d' armes a avoué"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le capitaine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a découvert"
+        },
+        {
+          "region_id": "np2",
+          "text": "le message secret"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière la tapisserie déchirée de le corridor nord ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le maître d' armes a avoué"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le capitaine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a découvert"
+        },
+        {
+          "region_id": "np2",
+          "text": "le message secret"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière la tapisserie déchirée de le corridor nord ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le maître d' armes a avoué"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le capitaine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a découvert"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière la tapisserie déchirée de le corridor nord ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le maître d' armes a avoué"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le capitaine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a découvert"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière la tapisserie déchirée de le corridor nord ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_009",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La marquise a révélé"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le chambellan"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rangé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le décret royal"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le tiroir scellé de le bureau de campagne ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La marquise a révélé"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le chambellan"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rangé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le décret royal"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le tiroir scellé de le bureau de campagne ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La marquise a révélé"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le chambellan"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rangé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le tiroir scellé de le bureau de campagne ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La marquise a révélé"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le chambellan"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rangé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le tiroir scellé de le bureau de campagne ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_010",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le greffier a noté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le notaire"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rédigé"
+        },
+        {
+          "region_id": "np2",
+          "text": "l' acte"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de la première page de le registre de le château ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le greffier a noté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le notaire"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rédigé"
+        },
+        {
+          "region_id": "np2",
+          "text": "l' acte"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de la première page de le registre de le château ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le greffier a noté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le notaire"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rédigé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de la première page de le registre de le château ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le greffier a noté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le notaire"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rédigé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de la première page de le registre de le château ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_011",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le roi a confié"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le médecin"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait versé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le poison"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la coupe d' argent lors de le banquet ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le roi a confié"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le médecin"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait versé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le poison"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la coupe d' argent lors de le banquet ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le roi a confié"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le médecin"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait versé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la coupe d' argent lors de le banquet ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le roi a confié"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le médecin"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait versé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la coupe d' argent lors de le banquet ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_012",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le cardinal a murmuré"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le testament"
+        },
+        {
+          "region_id": "prep",
+          "text": "entre les feuillets moisis de le vieux missel ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le cardinal a murmuré"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le testament"
+        },
+        {
+          "region_id": "prep",
+          "text": "entre les feuillets moisis de le vieux missel ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le cardinal a murmuré"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "entre les feuillets moisis de le vieux missel ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le cardinal a murmuré"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait dissimulé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "entre les feuillets moisis de le vieux missel ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_013",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le garde a reconnu"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le prisonnier"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait glissé"
+        },
+        {
+          "region_id": "np2",
+          "text": "la clef"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière la pierre descellée de le cachot ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le garde a reconnu"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le prisonnier"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait glissé"
+        },
+        {
+          "region_id": "np2",
+          "text": "la clef"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière la pierre descellée de le cachot ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le garde a reconnu"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le prisonnier"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait glissé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière la pierre descellée de le cachot ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le garde a reconnu"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le prisonnier"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait glissé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière la pierre descellée de le cachot ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_014",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le bailli a confirmé"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le bourgmestre"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait effacé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le nom"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de le parchemin royal de le registre de les serments ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le bailli a confirmé"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le bourgmestre"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait effacé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le nom"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de le parchemin royal de le registre de les serments ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le bailli a confirmé"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le bourgmestre"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait effacé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de le parchemin royal de le registre de les serments ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le bailli a confirmé"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le bourgmestre"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait effacé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de le parchemin royal de le registre de les serments ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_015",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le prévôt a révélé"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le forgeron"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "la chaîne"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le foyer éteint de la forge de le château ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le prévôt a révélé"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le forgeron"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "la chaîne"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le foyer éteint de la forge de le château ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le prévôt a révélé"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le forgeron"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le foyer éteint de la forge de le château ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le prévôt a révélé"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le forgeron"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans le foyer éteint de la forge de le château ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_016",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le capitaine a rapporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le soldat"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait brisé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le cachet"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de la lettre scellée de le roi ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le capitaine a rapporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le soldat"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait brisé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le cachet"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de la lettre scellée de le roi ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le capitaine a rapporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le soldat"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait brisé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de la lettre scellée de le roi ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le capitaine a rapporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le soldat"
+        },
+        {
+          "region_id": "verb",
+          "text": "avait brisé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "à le bas de la lettre scellée de le roi ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_017",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le comte a expliqué"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le valet"
+        },
+        {
+          "region_id": "verb",
+          "text": "a apporté"
+        },
+        {
+          "region_id": "np2",
+          "text": "le message"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le plateau d' argent de la salle d' audience ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le comte a expliqué"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le valet"
+        },
+        {
+          "region_id": "verb",
+          "text": "a apporté"
+        },
+        {
+          "region_id": "np2",
+          "text": "le message"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le plateau d' argent de la salle d' audience ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le comte a expliqué"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le valet"
+        },
+        {
+          "region_id": "verb",
+          "text": "a apporté"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le plateau d' argent de la salle d' audience ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le comte a expliqué"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le valet"
+        },
+        {
+          "region_id": "verb",
+          "text": "a apporté"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le plateau d' argent de la salle d' audience ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_018",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La servante a indiqué"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "la gouvernante"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rangé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le flacon"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière le rideau de velours de la chambre noire ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La servante a indiqué"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "la gouvernante"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rangé"
+        },
+        {
+          "region_id": "np2",
+          "text": "le flacon"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière le rideau de velours de la chambre noire ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La servante a indiqué"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "la gouvernante"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rangé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière le rideau de velours de la chambre noire ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La servante a indiqué"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "la gouvernante"
+        },
+        {
+          "region_id": "verb",
+          "text": "a rangé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "derrière le rideau de velours de la chambre noire ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_019",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le troubadour a dit"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le poète"
+        },
+        {
+          "region_id": "verb",
+          "text": "a écrit"
+        },
+        {
+          "region_id": "np2",
+          "text": "la strophe"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le vélin jauni de la chronique oubliée ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le troubadour a dit"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le poète"
+        },
+        {
+          "region_id": "verb",
+          "text": "a écrit"
+        },
+        {
+          "region_id": "np2",
+          "text": "la strophe"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le vélin jauni de la chronique oubliée ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le troubadour a dit"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le poète"
+        },
+        {
+          "region_id": "verb",
+          "text": "a écrit"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le vélin jauni de la chronique oubliée ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le troubadour a dit"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le poète"
+        },
+        {
+          "region_id": "verb",
+          "text": "a écrit"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le vélin jauni de la chronique oubliée ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_020",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le maréchal a vu"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le lieutenant"
+        },
+        {
+          "region_id": "verb",
+          "text": "a tracé"
+        },
+        {
+          "region_id": "np2",
+          "text": "la carte"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur la table renversée de le campement déserté ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le maréchal a vu"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le lieutenant"
+        },
+        {
+          "region_id": "verb",
+          "text": "a tracé"
+        },
+        {
+          "region_id": "np2",
+          "text": "la carte"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur la table renversée de le campement déserté ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le maréchal a vu"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le lieutenant"
+        },
+        {
+          "region_id": "verb",
+          "text": "a tracé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur la table renversée de le campement déserté ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le maréchal a vu"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le lieutenant"
+        },
+        {
+          "region_id": "verb",
+          "text": "a tracé"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur la table renversée de le campement déserté ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_021",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La reine a compris"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le conseiller"
+        },
+        {
+          "region_id": "verb",
+          "text": "a détruit"
+        },
+        {
+          "region_id": "np2",
+          "text": "le registre"
+        },
+        {
+          "region_id": "prep",
+          "text": "près de la cheminée éteinte de la tour ouest ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "La reine a compris"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le conseiller"
+        },
+        {
+          "region_id": "verb",
+          "text": "a détruit"
+        },
+        {
+          "region_id": "np2",
+          "text": "le registre"
+        },
+        {
+          "region_id": "prep",
+          "text": "près de la cheminée éteinte de la tour ouest ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La reine a compris"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le conseiller"
+        },
+        {
+          "region_id": "verb",
+          "text": "a détruit"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "près de la cheminée éteinte de la tour ouest ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "La reine a compris"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le conseiller"
+        },
+        {
+          "region_id": "verb",
+          "text": "a détruit"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "près de la cheminée éteinte de la tour ouest ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_022",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le duc a rapporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a réuni"
+        },
+        {
+          "region_id": "np2",
+          "text": "les fioles"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la sacoche de cuir de l' herboristerie de le couvent ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le duc a rapporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a réuni"
+        },
+        {
+          "region_id": "np2",
+          "text": "les fioles"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la sacoche de cuir de l' herboristerie de le couvent ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le duc a rapporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a réuni"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la sacoche de cuir de l' herboristerie de le couvent ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le duc a rapporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le moine"
+        },
+        {
+          "region_id": "verb",
+          "text": "a réuni"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la sacoche de cuir de l' herboristerie de le couvent ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_023",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le messager a apporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le scribe"
+        },
+        {
+          "region_id": "verb",
+          "text": "a recopié"
+        },
+        {
+          "region_id": "np2",
+          "text": "la prophétie"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le parchemin sacré de le temple effondré ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le messager a apporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le scribe"
+        },
+        {
+          "region_id": "verb",
+          "text": "a recopié"
+        },
+        {
+          "region_id": "np2",
+          "text": "la prophétie"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le parchemin sacré de le temple effondré ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le messager a apporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le scribe"
+        },
+        {
+          "region_id": "verb",
+          "text": "a recopié"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le parchemin sacré de le temple effondré ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le messager a apporté"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le scribe"
+        },
+        {
+          "region_id": "verb",
+          "text": "a recopié"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "sur le parchemin sacré de le temple effondré ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_024",
+    "phenomenon": "ldd-filler-gap-obj-extraction",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le valet a reconnu"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le garde"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "la clé"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la trappe rouillée de le plancher de la geôle ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le valet a reconnu"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le garde"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "la clé"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la trappe rouillée de le plancher de la geôle ."
+        }
+      ],
+      "what_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le valet a reconnu"
+        },
+        {
+          "region_id": "comp",
+          "text": "ce que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le garde"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la trappe rouillée de le plancher de la geôle ."
+        }
+      ],
+      "that_gap": [
+        {
+          "region_id": "prefix",
+          "text": "Le valet a reconnu"
+        },
+        {
+          "region_id": "comp",
+          "text": "que"
+        },
+        {
+          "region_id": "np1",
+          "text": "le garde"
+        },
+        {
+          "region_id": "verb",
+          "text": "a caché"
+        },
+        {
+          "region_id": "np2",
+          "text": "nan"
+        },
+        {
+          "region_id": "prep",
+          "text": "dans la trappe rouillée de le plancher de la geôle ."
+        }
+      ]
+    }
+  }
+]

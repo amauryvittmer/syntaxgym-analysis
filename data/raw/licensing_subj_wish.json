@@ -1,0 +1,2714 @@
+[
+  {
+    "item_id": "item_001",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "veux"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "partes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "veux"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "pars"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "partes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "pars"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_002",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "souhaite"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "veniez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce matin ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "souhaite"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "venez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce matin ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "remarque"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "veniez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce matin ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "remarque"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "venez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce matin ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_003",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "faut"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "finissions"
+        },
+        {
+          "region_id": "continuation",
+          "text": "maintenant ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "faut"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "finissons"
+        },
+        {
+          "region_id": "continuation",
+          "text": "maintenant ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "croit"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "finissions"
+        },
+        {
+          "region_id": "continuation",
+          "text": "maintenant ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "croit"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "finissons"
+        },
+        {
+          "region_id": "continuation",
+          "text": "maintenant ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_004",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "crains"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprennes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce projet ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "crains"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprends"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce projet ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprennes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce projet ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprends"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce projet ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_005",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "désire"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "sois"
+        },
+        {
+          "region_id": "continuation",
+          "text": "prudent ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "désire"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "es"
+        },
+        {
+          "region_id": "continuation",
+          "text": "prudent ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "pense"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "sois"
+        },
+        {
+          "region_id": "continuation",
+          "text": "prudent ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "pense"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "es"
+        },
+        {
+          "region_id": "continuation",
+          "text": "prudent ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_006",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "exigeons"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les invités"
+        },
+        {
+          "region_id": "verb",
+          "text": "soient"
+        },
+        {
+          "region_id": "continuation",
+          "text": "là ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "exigeons"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les invités"
+        },
+        {
+          "region_id": "verb",
+          "text": "sont"
+        },
+        {
+          "region_id": "continuation",
+          "text": "là ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "savons"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les invités"
+        },
+        {
+          "region_id": "verb",
+          "text": "soient"
+        },
+        {
+          "region_id": "continuation",
+          "text": "là ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "savons"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les invités"
+        },
+        {
+          "region_id": "verb",
+          "text": "sont"
+        },
+        {
+          "region_id": "continuation",
+          "text": "là ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_007",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Tu"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "préfères"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "je"
+        },
+        {
+          "region_id": "verb",
+          "text": "parte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "maintenant ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Tu"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "préfères"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "je"
+        },
+        {
+          "region_id": "verb",
+          "text": "pars"
+        },
+        {
+          "region_id": "continuation",
+          "text": "maintenant ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Tu"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "je"
+        },
+        {
+          "region_id": "verb",
+          "text": "parte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "maintenant ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Tu"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "je"
+        },
+        {
+          "region_id": "verb",
+          "text": "pars"
+        },
+        {
+          "region_id": "continuation",
+          "text": "maintenant ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_008",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "regrette"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprennes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "tout ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "regrette"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprends"
+        },
+        {
+          "region_id": "continuation",
+          "text": "tout ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "pense"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprennes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "tout ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "pense"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprends"
+        },
+        {
+          "region_id": "continuation",
+          "text": "tout ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_009",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "préfère"
+        },
+        {
+          "region_id": "compl",
+          "text": "qu'"
+        },
+        {
+          "region_id": "np.1",
+          "text": "il"
+        },
+        {
+          "region_id": "verb",
+          "text": "parte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce soir ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "préfère"
+        },
+        {
+          "region_id": "compl",
+          "text": "qu'"
+        },
+        {
+          "region_id": "np.1",
+          "text": "il"
+        },
+        {
+          "region_id": "verb",
+          "text": "part"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce soir ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "qu'"
+        },
+        {
+          "region_id": "np.1",
+          "text": "il"
+        },
+        {
+          "region_id": "verb",
+          "text": "part"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce soir ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "qu'"
+        },
+        {
+          "region_id": "np.1",
+          "text": "il"
+        },
+        {
+          "region_id": "verb",
+          "text": "parte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce soir ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_010",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "souhaite"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "fassiez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce projet ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "souhaite"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "faites"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce projet ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "constate"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "fassiez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce projet ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "constate"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "faites"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce projet ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_011",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "souhaite"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "Marie"
+        },
+        {
+          "region_id": "verb",
+          "text": "vienne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "souhaite"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "Marie"
+        },
+        {
+          "region_id": "verb",
+          "text": "vient"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "crois"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "Marie"
+        },
+        {
+          "region_id": "verb",
+          "text": "vienne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "crois"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "Marie"
+        },
+        {
+          "region_id": "verb",
+          "text": "vient"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_012",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "exige"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "partions"
+        },
+        {
+          "region_id": "continuation",
+          "text": "rapidement ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "exige"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "partons"
+        },
+        {
+          "region_id": "continuation",
+          "text": "rapidement ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "dit"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "partions"
+        },
+        {
+          "region_id": "continuation",
+          "text": "rapidement ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "dit"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "partons"
+        },
+        {
+          "region_id": "continuation",
+          "text": "rapidement ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_013",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "doute"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "Paul"
+        },
+        {
+          "region_id": "verb",
+          "text": "ait"
+        },
+        {
+          "region_id": "continuation",
+          "text": "raison ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "doute"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "Paul"
+        },
+        {
+          "region_id": "verb",
+          "text": "a"
+        },
+        {
+          "region_id": "continuation",
+          "text": "raison ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "pense"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "Paul"
+        },
+        {
+          "region_id": "verb",
+          "text": "ait"
+        },
+        {
+          "region_id": "continuation",
+          "text": "raison ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "pense"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "Paul"
+        },
+        {
+          "region_id": "verb",
+          "text": "a"
+        },
+        {
+          "region_id": "continuation",
+          "text": "raison ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_014",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "exigeons"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les résultats"
+        },
+        {
+          "region_id": "verb",
+          "text": "soient"
+        },
+        {
+          "region_id": "continuation",
+          "text": "prêts bientôt ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "exigeons"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les résultats"
+        },
+        {
+          "region_id": "verb",
+          "text": "sont"
+        },
+        {
+          "region_id": "continuation",
+          "text": "prêts bientôt ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "constatons"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les résultats"
+        },
+        {
+          "region_id": "verb",
+          "text": "soient"
+        },
+        {
+          "region_id": "continuation",
+          "text": "prêts bientôt ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "constatons"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les résultats"
+        },
+        {
+          "region_id": "verb",
+          "text": "sont"
+        },
+        {
+          "region_id": "continuation",
+          "text": "prêts bientôt ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_015",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "souhaite"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "parlions"
+        },
+        {
+          "region_id": "continuation",
+          "text": "encore ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "souhaite"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "parlons"
+        },
+        {
+          "region_id": "continuation",
+          "text": "encore ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "affirme"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "parlions"
+        },
+        {
+          "region_id": "continuation",
+          "text": "encore ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "affirme"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "parlons"
+        },
+        {
+          "region_id": "continuation",
+          "text": "encore ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_016",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "veut"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "sois"
+        },
+        {
+          "region_id": "continuation",
+          "text": "présente ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "veut"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "es"
+        },
+        {
+          "region_id": "continuation",
+          "text": "présente ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "apprend"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "sois"
+        },
+        {
+          "region_id": "continuation",
+          "text": "présente ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "apprend"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "es"
+        },
+        {
+          "region_id": "continuation",
+          "text": "présente ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_017",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "J'"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "aimerais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "viennes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "souvent ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "J'"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "aimerais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "viens"
+        },
+        {
+          "region_id": "continuation",
+          "text": "souvent ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "viennes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "souvent ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "viens"
+        },
+        {
+          "region_id": "continuation",
+          "text": "souvent ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_018",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "faut"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "sachiez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce fait ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "faut"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "savez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce fait ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "affirme"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "sachiez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce fait ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "affirme"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "savez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce fait ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_019",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "crains"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les délais"
+        },
+        {
+          "region_id": "verb",
+          "text": "soient"
+        },
+        {
+          "region_id": "continuation",
+          "text": "trop courts ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "crains"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les délais"
+        },
+        {
+          "region_id": "verb",
+          "text": "sont"
+        },
+        {
+          "region_id": "continuation",
+          "text": "trop courts ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "constate"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les délais"
+        },
+        {
+          "region_id": "verb",
+          "text": "soient"
+        },
+        {
+          "region_id": "continuation",
+          "text": "trop courts ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "constate"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "les délais"
+        },
+        {
+          "region_id": "verb",
+          "text": "sont"
+        },
+        {
+          "region_id": "continuation",
+          "text": "trop courts ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_020",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "désire"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "réussisses"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "désire"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "réussis"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "croit"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "réussisses"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "croit"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "réussis"
+        },
+        {
+          "region_id": "continuation",
+          "text": "demain ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_021",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "veux"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "fasses"
+        },
+        {
+          "region_id": "continuation",
+          "text": "attention ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "veux"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "fais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "attention ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "fasses"
+        },
+        {
+          "region_id": "continuation",
+          "text": "attention ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "sais"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "tu"
+        },
+        {
+          "region_id": "verb",
+          "text": "fais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "attention ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_022",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "doute"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "marchions"
+        },
+        {
+          "region_id": "continuation",
+          "text": "souvent ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "doute"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "marchons"
+        },
+        {
+          "region_id": "continuation",
+          "text": "souvent ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "affirme"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "marchions"
+        },
+        {
+          "region_id": "continuation",
+          "text": "souvent ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "affirme"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "nous"
+        },
+        {
+          "region_id": "verb",
+          "text": "marchions"
+        },
+        {
+          "region_id": "continuation",
+          "text": "souvent ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_023",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "J'"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "espère"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "compreniez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vite ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "J'"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "espère"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprenez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vite ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "constate"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "compreniez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vite ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "constate"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "vous"
+        },
+        {
+          "region_id": "verb",
+          "text": "comprenez"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vite ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_024",
+    "phenomenon": "licensing_subj_wish",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "wish_subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "doute"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "la solution"
+        },
+        {
+          "region_id": "verb",
+          "text": "soit"
+        },
+        {
+          "region_id": "continuation",
+          "text": "efficace ."
+        }
+      ],
+      "wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "doute"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "la solution"
+        },
+        {
+          "region_id": "verb",
+          "text": "est"
+        },
+        {
+          "region_id": "continuation",
+          "text": "efficace ."
+        }
+      ],
+      "no-wish_subj": [
+        {
+          "region_id": "np",
+          "text": "J'"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "observe"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "la solution"
+        },
+        {
+          "region_id": "verb",
+          "text": "soit"
+        },
+        {
+          "region_id": "continuation",
+          "text": "efficace ."
+        }
+      ],
+      "no-wish_no-subj": [
+        {
+          "region_id": "np",
+          "text": "J'"
+        },
+        {
+          "region_id": "verb_m",
+          "text": "observe"
+        },
+        {
+          "region_id": "compl",
+          "text": "que"
+        },
+        {
+          "region_id": "np.1",
+          "text": "la solution"
+        },
+        {
+          "region_id": "verb",
+          "text": "est"
+        },
+        {
+          "region_id": "continuation",
+          "text": "efficace ."
+        }
+      ]
+    }
+  }
+]

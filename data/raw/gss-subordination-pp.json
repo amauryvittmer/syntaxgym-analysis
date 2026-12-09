@@ -1,0 +1,2330 @@
+[
+  {
+    "item_id": "item_001",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le médecin"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en blouse de lin"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "étudiait le manuscrit"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur les maladies de le siècle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le médecin"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en blouse de lin"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "étudiait le manuscrit"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur les maladies de le siècle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le médecin"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en blouse de lin"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "étudiait le manuscrit"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur les maladies de le siècle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le chirurgien entra dans la pièce ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le médecin"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en blouse de lin"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "étudiait le manuscrit"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur les maladies de le siècle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le chirurgien entra dans la pièce ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_002",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que le comte"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à la lumière de la lune"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "examinait le parchemin"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son confrère"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le comte"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à la lumière de la lune"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "examinait le parchemin"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son confrère"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que le comte"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à la lumière de la lune"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "examinait le parchemin"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son confrère"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le valet préparait le dîner ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le comte"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à la lumière de la lune"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "examinait le parchemin"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son confrère"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le valet préparait le dîner ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_003",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que la duchesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en hommage à le roi"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "parlait à le conseil"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de les réformes importantes"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La duchesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en hommage à le roi"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "parlait à le conseil"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de les réformes importantes"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que la duchesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en hommage à le roi"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "parlait à le conseil"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de les réformes importantes"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le chambellan quittait la salle ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La duchesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en hommage à le roi"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "parlait à le conseil"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de les réformes importantes"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le chambellan quittait la salle ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_004",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque le capitaine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec le registre de la maison sous le bras"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "observait le plan de bataille"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son général"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le capitaine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec le registre de la maison sous le bras"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "observait le plan de bataille"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son général"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque le capitaine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec le registre de la maison sous le bras"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "observait le plan de bataille"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son général"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les soldats s' alignaient dans la cour ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le capitaine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec le registre de la maison sous le bras"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "observait le plan de bataille"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son général"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les soldats s' alignaient dans la cour ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_005",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le prêtre"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "qui avait revêtu une chasuble neuve"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "commençait le sermon"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "qu' il avait composé la veille"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le prêtre"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "qui avait revêtu une chasuble neuve"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "commençait le sermon"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "qu' il avait composé la veille"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le prêtre"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "qui avait revêtu une chasuble neuve"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "commençait le sermon"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "qu' il avait composé la veille"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les fidèles s' agenouillèrent ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le prêtre"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "qui avait revêtu une chasuble neuve"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "commençait le sermon"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "qu' il avait composé la veille"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les fidèles s' agenouillèrent ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_006",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que le marquis"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en longue blouse blanche"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait la lettre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur plusieurs avancées récentes en médecine"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le marquis"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en longue blouse blanche"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait la lettre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur plusieurs avancées récentes en médecine"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que le marquis"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en longue blouse blanche"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait la lettre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur plusieurs avancées récentes en médecine"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", la servante préparait le thé ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le marquis"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en longue blouse blanche"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait la lettre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur plusieurs avancées récentes en médecine"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", la servante préparait le thé ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_007",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que le juge"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en chasuble dorée"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait son verdict"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la salle d' audience"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le juge"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en chasuble dorée"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait son verdict"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la salle d' audience"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que le juge"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en chasuble dorée"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait son verdict"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la salle d' audience"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les témoins attendaient dans le couloir ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le juge"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en chasuble dorée"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait son verdict"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la salle d' audience"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les témoins attendaient dans le couloir ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_008",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque la reine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en robe de soie"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "recevait les ambassadeurs"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la grande salle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La reine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en robe de soie"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "recevait les ambassadeurs"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la grande salle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque la reine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en robe de soie"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "recevait les ambassadeurs"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la grande salle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les musiciens accordaient leurs instruments ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La reine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en robe de soie"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "recevait les ambassadeurs"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la grande salle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les musiciens accordaient leurs instruments ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_009",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le chevalier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec l' épée de son père"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "récitait les serments de l' ordre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "près de la cheminée"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le chevalier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec l' épée de son père"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "récitait les serments de l' ordre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "près de la cheminée"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le chevalier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec l' épée de son père"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "récitait les serments de l' ordre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "près de la cheminée"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", son écuyer rangeait les armures ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le chevalier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec l' épée de son père"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "récitait les serments de l' ordre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "près de la cheminée"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", son écuyer rangeait les armures ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_010",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que la baronne"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en robe pourpre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "participait à le bal"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de la noblesse réunie"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La baronne"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en robe pourpre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "participait à le bal"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de la noblesse réunie"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que la baronne"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en robe pourpre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "participait à le bal"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de la noblesse réunie"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les invités bavardaient sous les lustres ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La baronne"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en robe pourpre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "participait à le bal"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de la noblesse réunie"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les invités bavardaient sous les lustres ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_011",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que l' abbé"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "de Marseille"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "prêchait dans la chapelle"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "du roi"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "L' abbé"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "de Marseille"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "prêchait dans la chapelle"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "du roi"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que l' abbé"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "de Marseille"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "prêchait dans la chapelle"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "du roi"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les paroissiens écoutaient attentivement ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "L' abbé"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "de Marseille"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "prêchait dans la chapelle"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "du roi"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les paroissiens écoutaient attentivement ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_012",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque le poète"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en uniforme éclatant"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "composait une ballade"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "à le coin de le feu"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le poète"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en uniforme éclatant"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "composait une ballade"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "à le coin de le feu"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque le poète"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en uniforme éclatant"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "composait une ballade"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "à le coin de le feu"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", la servante écoutait en silence ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le poète"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en uniforme éclatant"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "composait une ballade"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "à le coin de le feu"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", la servante écoutait en silence ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_013",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le notaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en proie à la folie"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "signait les documents"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "à les couleurs étranges"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le notaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en proie à la folie"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "signait les documents"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "à les couleurs étranges"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le notaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en proie à la folie"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "signait les documents"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "à les couleurs étranges"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le clerc classait les dossiers ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le notaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en proie à la folie"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "signait les documents"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "à les couleurs étranges"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le clerc classait les dossiers ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_014",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que le secrétaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à le service de le ministre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait la correspondance"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "du baron"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le secrétaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à le service de le ministre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait la correspondance"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "du baron"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que le secrétaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à le service de le ministre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait la correspondance"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "du baron"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", l' assistant rangeait les plumes ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le secrétaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à le service de le ministre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait la correspondance"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "du baron"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", l' assistant rangeait les plumes ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_015",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que la princesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en cape noire"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait un livre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur l' histoire ancienne de le royaume"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La princesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en cape noire"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait un livre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur l' histoire ancienne de le royaume"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que la princesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en cape noire"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait un livre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur l' histoire ancienne de le royaume"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", sa dame d' honneur brodait ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La princesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en cape noire"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait un livre"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sur l' histoire ancienne de le royaume"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", sa dame d' honneur brodait ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_016",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque le sorcier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à l' écart de le village"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "mélangeait les potions"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son invention"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le sorcier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à l' écart de le village"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "mélangeait les potions"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son invention"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque le sorcier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à l' écart de le village"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "mélangeait les potions"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son invention"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les villageois prirent la fuite ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le sorcier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à l' écart de le village"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "mélangeait les potions"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de son invention"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les villageois prirent la fuite ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_017",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le capitaine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "depuis le pont supérieur"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "ordonnait la préparation"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de la bataille"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le capitaine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "depuis le pont supérieur"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "ordonnait la préparation"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de la bataille"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme le capitaine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "depuis le pont supérieur"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "ordonnait la préparation"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de la bataille"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les marins travaillaient en silence ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le capitaine"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "depuis le pont supérieur"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "ordonnait la préparation"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de la bataille"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les marins travaillaient en silence ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_018",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que le duc"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en veste grise"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "discutait de les traités"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la salle de le trône"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le duc"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en veste grise"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "discutait de les traités"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la salle de le trône"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que le duc"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en veste grise"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "discutait de les traités"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la salle de le trône"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les conseillers regardaient par la fenêtre ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le duc"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en veste grise"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "discutait de les traités"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la salle de le trône"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les conseillers regardaient par la fenêtre ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_019",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque la servante"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à le service de la maison"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "nettoyait les vitres"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la grande salle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La servante"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à le service de la maison"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "nettoyait les vitres"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la grande salle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque la servante"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à le service de la maison"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "nettoyait les vitres"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la grande salle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le cuisinier préparait le repas de le soir ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La servante"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "à le service de la maison"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "nettoyait les vitres"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "dans la grande salle"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le cuisinier préparait le repas de le soir ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_020",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que le mousquetaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en habit sobre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "maniait l' épée"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de l' armurerie de le palais"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le mousquetaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en habit sobre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "maniait l' épée"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de l' armurerie de le palais"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que le mousquetaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en habit sobre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "maniait l' épée"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de l' armurerie de le palais"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le capitaine observait en silence ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le mousquetaire"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en habit sobre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "maniait l' épée"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de l' armurerie de le palais"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le capitaine observait en silence ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_021",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme la comtesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "sur invitation de le cardinal"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait le billet"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "devant la porte"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La comtesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "sur invitation de le cardinal"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait le billet"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "devant la porte"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Comme la comtesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "sur invitation de le cardinal"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait le billet"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "devant la porte"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", la gouvernante refermait les volets ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "La comtesse"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "sur invitation de le cardinal"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "lisait le billet"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "devant la porte"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", la gouvernante refermait les volets ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_022",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que l' officier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en uniforme"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "étudiait les cartes"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de le cabinet de guerre"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "L' officier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en uniforme"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "étudiait les cartes"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de le cabinet de guerre"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Tandis que l' officier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en uniforme"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "étudiait les cartes"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de le cabinet de guerre"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les soldats attendaient les ordres ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "L' officier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "en uniforme"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "étudiait les cartes"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de le cabinet de guerre"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les soldats attendaient les ordres ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_023",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque l' espion"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec le soutien de le ministre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait le rapport"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de sa mission"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "L' espion"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec le soutien de le ministre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait le rapport"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de sa mission"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Puisque l' espion"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec le soutien de le ministre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait le rapport"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de sa mission"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le soldat montait la garde devant la porte ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "L' espion"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "avec le soutien de le ministre"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "rédigeait le rapport"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "de sa mission"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", le soldat montait la garde devant la porte ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_024",
+    "phenomenon": "gss-subordination-pp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que le chevalier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "qui avait vu mille batailles"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "traversait la salle"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sous les tapisseries anciennes"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "no-sub_no-matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le chevalier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "qui avait vu mille batailles"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "traversait la salle"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sous les tapisseries anciennes"
+        },
+        {
+          "region_id": "main_clause",
+          "text": "."
+        }
+      ],
+      "sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Alors que le chevalier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "qui avait vu mille batailles"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "traversait la salle"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sous les tapisseries anciennes"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les dames de la cour chuchotaient entre elles ."
+        }
+      ],
+      "no-sub_matrix": [
+        {
+          "region_id": "subordinate clause 1",
+          "text": "Le chevalier"
+        },
+        {
+          "region_id": "subj_modifier",
+          "text": "qui avait vu mille batailles"
+        },
+        {
+          "region_id": "subordinate clause 2",
+          "text": "traversait la salle"
+        },
+        {
+          "region_id": "obj_modifier",
+          "text": "sous les tapisseries anciennes"
+        },
+        {
+          "region_id": "main_clause",
+          "text": ", les dames de la cour chuchotaient entre elles ."
+        }
+      ]
+    }
+  }
+]

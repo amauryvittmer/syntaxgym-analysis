@@ -1,0 +1,2158 @@
+[
+  {
+    "item_id": "item_001",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "messager"
+        },
+        {
+          "region_id": "modifier",
+          "text": "que mon frère connaît"
+        },
+        {
+          "region_id": "verb1",
+          "text": "suit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "court"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "messager"
+        },
+        {
+          "region_id": "modifier",
+          "text": "que mon frère connaît"
+        },
+        {
+          "region_id": "verb1",
+          "text": "court"
+        },
+        {
+          "region_id": "verb2",
+          "text": "suit"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_002",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui revenait de permission"
+        },
+        {
+          "region_id": "verb1",
+          "text": "gronde"
+        },
+        {
+          "region_id": "verb2",
+          "text": "s' enfuit"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui revenait de permission"
+        },
+        {
+          "region_id": "verb1",
+          "text": "s' enfuit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "gronde"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_003",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "cheval"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "l'"
+        },
+        {
+          "region_id": "np_2",
+          "text": "écuyer"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qu' on respectait pour sa bravoure"
+        },
+        {
+          "region_id": "verb1",
+          "text": "nourrit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "hennit"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "cheval"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "l'"
+        },
+        {
+          "region_id": "np_2",
+          "text": "écuyer"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qu' on respectait pour sa bravoure"
+        },
+        {
+          "region_id": "verb1",
+          "text": "hennit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "nourrit"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_004",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "geôlier"
+        },
+        {
+          "region_id": "modifier",
+          "text": "de faction ce soir là"
+        },
+        {
+          "region_id": "verb1",
+          "text": "surveille"
+        },
+        {
+          "region_id": "verb2",
+          "text": "dort"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "geôlier"
+        },
+        {
+          "region_id": "modifier",
+          "text": "de faction ce soir là"
+        },
+        {
+          "region_id": "verb1",
+          "text": "dort"
+        },
+        {
+          "region_id": "verb2",
+          "text": "surveille"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_005",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "garde"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "modifier",
+          "text": "de le régiment"
+        },
+        {
+          "region_id": "verb1",
+          "text": "observe"
+        },
+        {
+          "region_id": "verb2",
+          "text": "tousse"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "garde"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "modifier",
+          "text": "de le régiment"
+        },
+        {
+          "region_id": "verb1",
+          "text": "tousse"
+        },
+        {
+          "region_id": "verb2",
+          "text": "observe"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_006",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "voleur"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "sergent"
+        },
+        {
+          "region_id": "modifier",
+          "text": "portant un sac volé et ensanglanté"
+        },
+        {
+          "region_id": "verb1",
+          "text": "suit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "trébuche"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "voleur"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "sergent"
+        },
+        {
+          "region_id": "modifier",
+          "text": "portant un sac volé et ensanglanté"
+        },
+        {
+          "region_id": "verb1",
+          "text": "trébuche"
+        },
+        {
+          "region_id": "verb2",
+          "text": "suit"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_007",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "duc"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qu' on avait vu sous le vieux chêne"
+        },
+        {
+          "region_id": "verb1",
+          "text": "provoque"
+        },
+        {
+          "region_id": "verb2",
+          "text": "recule"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "duc"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qu' on avait vu sous le vieux chêne"
+        },
+        {
+          "region_id": "verb1",
+          "text": "recule"
+        },
+        {
+          "region_id": "verb2",
+          "text": "provoque"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_008",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "noble"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paysan"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui venait de perdre son frère"
+        },
+        {
+          "region_id": "verb1",
+          "text": "frappe"
+        },
+        {
+          "region_id": "verb2",
+          "text": "s’ enfuit"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "noble"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paysan"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui venait de perdre son frère"
+        },
+        {
+          "region_id": "verb1",
+          "text": "s' enfuit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "frappe"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_009",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "L'"
+        },
+        {
+          "region_id": "np_1",
+          "text": "espion"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "ministre"
+        },
+        {
+          "region_id": "modifier",
+          "text": "recherché par la police"
+        },
+        {
+          "region_id": "verb1",
+          "text": "écoute"
+        },
+        {
+          "region_id": "verb2",
+          "text": "tremble"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "L'"
+        },
+        {
+          "region_id": "np_1",
+          "text": "espion"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "ministre"
+        },
+        {
+          "region_id": "modifier",
+          "text": "recherché par la police"
+        },
+        {
+          "region_id": "verb1",
+          "text": "tremble"
+        },
+        {
+          "region_id": "verb2",
+          "text": "écoute"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_010",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "mousquetaire"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "cardinal"
+        },
+        {
+          "region_id": "modifier",
+          "text": "que le roi venait de rencontrer"
+        },
+        {
+          "region_id": "verb1",
+          "text": "menace"
+        },
+        {
+          "region_id": "verb2",
+          "text": "obéit"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "mousquetaire"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "cardinal"
+        },
+        {
+          "region_id": "modifier",
+          "text": "que le roi venait de rencontrer"
+        },
+        {
+          "region_id": "verb1",
+          "text": "obéit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "menace"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_011",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "chevalier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "moine"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui venait de prêcher à la cour"
+        },
+        {
+          "region_id": "verb1",
+          "text": "regarde"
+        },
+        {
+          "region_id": "verb2",
+          "text": "bâille"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "chevalier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "moine"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui venait de prêcher à la cour"
+        },
+        {
+          "region_id": "verb1",
+          "text": "bâille"
+        },
+        {
+          "region_id": "verb2",
+          "text": "regarde"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_012",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "paysan"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "noble"
+        },
+        {
+          "region_id": "modifier",
+          "text": "couvert d' un manteau rouge"
+        },
+        {
+          "region_id": "verb1",
+          "text": "observe"
+        },
+        {
+          "region_id": "verb2",
+          "text": "travaille"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "paysan"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "noble"
+        },
+        {
+          "region_id": "modifier",
+          "text": "couvert d' un manteau rouge"
+        },
+        {
+          "region_id": "verb1",
+          "text": "travaille"
+        },
+        {
+          "region_id": "verb2",
+          "text": "observe"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_013",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "marchand"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "bourgeois"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui portait une bourse pleine"
+        },
+        {
+          "region_id": "verb1",
+          "text": "salue"
+        },
+        {
+          "region_id": "verb2",
+          "text": "répond"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "marchand"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "bourgeois"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui portait une bourse pleine"
+        },
+        {
+          "region_id": "verb1",
+          "text": "répond"
+        },
+        {
+          "region_id": "verb2",
+          "text": "salue"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_014",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à le visage marqué par la guerre"
+        },
+        {
+          "region_id": "verb1",
+          "text": "écoute"
+        },
+        {
+          "region_id": "verb2",
+          "text": "dort"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à le visage marqué par la guerre"
+        },
+        {
+          "region_id": "verb1",
+          "text": "dort"
+        },
+        {
+          "region_id": "verb2",
+          "text": "écoute"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_015",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prêtre"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui venait de confesser un secret"
+        },
+        {
+          "region_id": "verb1",
+          "text": "écoute"
+        },
+        {
+          "region_id": "verb2",
+          "text": "hésite"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prêtre"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui venait de confesser un secret"
+        },
+        {
+          "region_id": "verb1",
+          "text": "hésite"
+        },
+        {
+          "region_id": "verb2",
+          "text": "écoute"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_016",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "valet"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à les bottes couvertes de boue"
+        },
+        {
+          "region_id": "verb1",
+          "text": "salue"
+        },
+        {
+          "region_id": "verb2",
+          "text": "s’ endort"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "valet"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à les bottes couvertes de boue"
+        },
+        {
+          "region_id": "verb1",
+          "text": "s' endort"
+        },
+        {
+          "region_id": "verb2",
+          "text": "salue"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_017",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "médecin"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "malade"
+        },
+        {
+          "region_id": "modifier",
+          "text": "dont le bras était blessé"
+        },
+        {
+          "region_id": "verb1",
+          "text": "appelle"
+        },
+        {
+          "region_id": "verb2",
+          "text": "dort"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "médecin"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "malade"
+        },
+        {
+          "region_id": "modifier",
+          "text": "dont le bras était blessé"
+        },
+        {
+          "region_id": "verb1",
+          "text": "dort"
+        },
+        {
+          "region_id": "verb2",
+          "text": "appelle"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_018",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui portait l' étendard"
+        },
+        {
+          "region_id": "verb1",
+          "text": "dort"
+        },
+        {
+          "region_id": "verb2",
+          "text": "applaudit"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui portait l' étendard"
+        },
+        {
+          "region_id": "verb1",
+          "text": "applaudit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "dort"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_019",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "voleur"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "juge"
+        },
+        {
+          "region_id": "modifier",
+          "text": "dont la voix tremblait"
+        },
+        {
+          "region_id": "verb1",
+          "text": "accuse"
+        },
+        {
+          "region_id": "verb2",
+          "text": "arrive"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "voleur"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "juge"
+        },
+        {
+          "region_id": "modifier",
+          "text": "dont la voix tremblait"
+        },
+        {
+          "region_id": "verb1",
+          "text": "arrive"
+        },
+        {
+          "region_id": "verb2",
+          "text": "accuse"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_020",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "mousquetaire"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "cardinal"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à le regard impassible"
+        },
+        {
+          "region_id": "verb1",
+          "text": "interroge"
+        },
+        {
+          "region_id": "verb2",
+          "text": "proteste"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "mousquetaire"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "cardinal"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à le regard impassible"
+        },
+        {
+          "region_id": "verb1",
+          "text": "proteste"
+        },
+        {
+          "region_id": "verb2",
+          "text": "interroge"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_021",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "cavalier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paysan"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui portait un sac de blé"
+        },
+        {
+          "region_id": "verb1",
+          "text": "poursuit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "s' enfuit"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "cavalier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paysan"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui portait un sac de blé"
+        },
+        {
+          "region_id": "verb1",
+          "text": "s' enfuit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "poursuit"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_022",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "noble"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "serviteur"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à le manteau trempé"
+        },
+        {
+          "region_id": "verb1",
+          "text": "remercie"
+        },
+        {
+          "region_id": "verb2",
+          "text": "proteste"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "noble"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "serviteur"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à le manteau trempé"
+        },
+        {
+          "region_id": "verb1",
+          "text": "proteste"
+        },
+        {
+          "region_id": "verb2",
+          "text": "remercie"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_023",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "geôlier"
+        },
+        {
+          "region_id": "modifier",
+          "text": "dont les clés tintaient"
+        },
+        {
+          "region_id": "verb1",
+          "text": "observe"
+        },
+        {
+          "region_id": "verb2",
+          "text": "rêve"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "geôlier"
+        },
+        {
+          "region_id": "modifier",
+          "text": "dont les clés tintaient"
+        },
+        {
+          "region_id": "verb1",
+          "text": "rêve"
+        },
+        {
+          "region_id": "verb2",
+          "text": "observe"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_024",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "villageois"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "modifier",
+          "text": "couvert de poussière"
+        },
+        {
+          "region_id": "verb1",
+          "text": "menace"
+        },
+        {
+          "region_id": "verb2",
+          "text": "revient"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "villageois"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "modifier",
+          "text": "couvert de poussière"
+        },
+        {
+          "region_id": "verb1",
+          "text": "revient"
+        },
+        {
+          "region_id": "verb2",
+          "text": "menace"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_025",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "magistrat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "scribe"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui écrivait dans un registre"
+        },
+        {
+          "region_id": "verb1",
+          "text": "regarde"
+        },
+        {
+          "region_id": "verb2",
+          "text": "bâille"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "magistrat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "scribe"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui écrivait dans un registre"
+        },
+        {
+          "region_id": "verb1",
+          "text": "bâille"
+        },
+        {
+          "region_id": "verb2",
+          "text": "regarde"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_026",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "condamné"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "bourreau"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui préparait sa hache"
+        },
+        {
+          "region_id": "verb1",
+          "text": "regarde"
+        },
+        {
+          "region_id": "verb2",
+          "text": "se redresse"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "condamné"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "bourreau"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui préparait sa hache"
+        },
+        {
+          "region_id": "verb1",
+          "text": "se redresse"
+        },
+        {
+          "region_id": "verb2",
+          "text": "regarde"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_027",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "pilote"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "matelot"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à le foulard rouge"
+        },
+        {
+          "region_id": "verb1",
+          "text": "salue"
+        },
+        {
+          "region_id": "verb2",
+          "text": "hésite"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "pilote"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "matelot"
+        },
+        {
+          "region_id": "modifier",
+          "text": "à le foulard rouge"
+        },
+        {
+          "region_id": "verb1",
+          "text": "hésite"
+        },
+        {
+          "region_id": "verb2",
+          "text": "salue"
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_028",
+    "phenomenon": "center_embedding_pairs_w_modifier",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "roi"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "sénéchal"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui venait d' arriver"
+        },
+        {
+          "region_id": "verb1",
+          "text": "apprécie"
+        },
+        {
+          "region_id": "verb2",
+          "text": "rit"
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "roi"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "sénéchal"
+        },
+        {
+          "region_id": "modifier",
+          "text": "qui venait d' arriver"
+        },
+        {
+          "region_id": "verb1",
+          "text": "rit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "apprécie"
+        }
+      ]
+    }
+  }
+]

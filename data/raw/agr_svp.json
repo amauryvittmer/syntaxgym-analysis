@@ -1,0 +1,3482 @@
+[
+  {
+    "item_id": "item_001",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "chevalier"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "blessé"
+        },
+        {
+          "region_id": "8",
+          "text": "marchait"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "chevalier"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "blessé"
+        },
+        {
+          "region_id": "8",
+          "text": "marchait"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "chevalier"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "blessé"
+        },
+        {
+          "region_id": "8",
+          "text": "marchais"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "chevalier"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "blessé"
+        },
+        {
+          "region_id": "8",
+          "text": "marchais"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_002",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "capitaines"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "vus"
+        },
+        {
+          "region_id": "8",
+          "text": "parlent"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "capitaines"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "vus"
+        },
+        {
+          "region_id": "8",
+          "text": "parlent"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "capitaines"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "vus"
+        },
+        {
+          "region_id": "8",
+          "text": "parlons"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "capitaines"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "vus"
+        },
+        {
+          "region_id": "8",
+          "text": "parlez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_003",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "reine"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "servie"
+        },
+        {
+          "region_id": "8",
+          "text": "parlera"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "reine"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "servie"
+        },
+        {
+          "region_id": "8",
+          "text": "parlera"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "reine"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "servie"
+        },
+        {
+          "region_id": "8",
+          "text": "parlerai"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "reine"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "servie"
+        },
+        {
+          "region_id": "8",
+          "text": "parleras"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_004",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "servantes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "appelées"
+        },
+        {
+          "region_id": "8",
+          "text": "viendront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "servantes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "appelées"
+        },
+        {
+          "region_id": "8",
+          "text": "viendront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "servantes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "appelées"
+        },
+        {
+          "region_id": "8",
+          "text": "viendrons"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "servantes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "appelées"
+        },
+        {
+          "region_id": "8",
+          "text": "viendrez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_005",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivi"
+        },
+        {
+          "region_id": "8",
+          "text": "partit"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivi"
+        },
+        {
+          "region_id": "8",
+          "text": "partit"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "capitaines"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivi"
+        },
+        {
+          "region_id": "8",
+          "text": "partis"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "capitaines"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "a"
+        },
+        {
+          "region_id": "7",
+          "text": "suivi"
+        },
+        {
+          "region_id": "8",
+          "text": "partis"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_006",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "cardinaux"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "craints"
+        },
+        {
+          "region_id": "8",
+          "text": "parlèrent"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "cardinaux"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "craints"
+        },
+        {
+          "region_id": "8",
+          "text": "parlèrent"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "cardinaux"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "craints"
+        },
+        {
+          "region_id": "8",
+          "text": "parlerons"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "cardinaux"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "craints"
+        },
+        {
+          "region_id": "8",
+          "text": "parlerez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_007",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "comtesse"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "accompagnée"
+        },
+        {
+          "region_id": "8",
+          "text": "venait"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "comtesse"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "accompagnée"
+        },
+        {
+          "region_id": "8",
+          "text": "venait"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "comtesses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "accompagnée"
+        },
+        {
+          "region_id": "8",
+          "text": "venais"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "comtesses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "accompagnée"
+        },
+        {
+          "region_id": "8",
+          "text": "venais"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_008",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "duchesses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "saluées"
+        },
+        {
+          "region_id": "8",
+          "text": "parlent"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "duchesses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "saluées"
+        },
+        {
+          "region_id": "8",
+          "text": "parlent"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "duchesses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "saluées"
+        },
+        {
+          "region_id": "8",
+          "text": "parlons"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "duchesses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "saluées"
+        },
+        {
+          "region_id": "8",
+          "text": "parlez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_009",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "aurai"
+        },
+        {
+          "region_id": "7",
+          "text": "invité"
+        },
+        {
+          "region_id": "8",
+          "text": "arrivera"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "auras"
+        },
+        {
+          "region_id": "7",
+          "text": "invité"
+        },
+        {
+          "region_id": "8",
+          "text": "arrivera"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "aurai"
+        },
+        {
+          "region_id": "7",
+          "text": "invité"
+        },
+        {
+          "region_id": "8",
+          "text": "arriverai"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "auras"
+        },
+        {
+          "region_id": "7",
+          "text": "invité"
+        },
+        {
+          "region_id": "8",
+          "text": "arriveras"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_010",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "princes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "aurons"
+        },
+        {
+          "region_id": "7",
+          "text": "protégés"
+        },
+        {
+          "region_id": "8",
+          "text": "mourront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "princes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aurez"
+        },
+        {
+          "region_id": "7",
+          "text": "protégés"
+        },
+        {
+          "region_id": "8",
+          "text": "mourront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "princes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "aurons"
+        },
+        {
+          "region_id": "7",
+          "text": "protégés"
+        },
+        {
+          "region_id": "8",
+          "text": "mourrons"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "princes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aurez"
+        },
+        {
+          "region_id": "7",
+          "text": "protégés"
+        },
+        {
+          "region_id": "8",
+          "text": "mourrez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_011",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "marchande"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "remerciée"
+        },
+        {
+          "region_id": "8",
+          "text": "parle"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "marchande"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "remerciée"
+        },
+        {
+          "region_id": "8",
+          "text": "parle"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "marchande"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "remerciée"
+        },
+        {
+          "region_id": "8",
+          "text": "parle"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "marchande"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "remerciée"
+        },
+        {
+          "region_id": "8",
+          "text": "parles"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_012",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "baronnes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "aidées"
+        },
+        {
+          "region_id": "8",
+          "text": "prient"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "baronnes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "aidées"
+        },
+        {
+          "region_id": "8",
+          "text": "prient"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "baronnes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "aidées"
+        },
+        {
+          "region_id": "8",
+          "text": "prions"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "baronnes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "aidées"
+        },
+        {
+          "region_id": "8",
+          "text": "priez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_013",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "roi"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "redouté"
+        },
+        {
+          "region_id": "8",
+          "text": "partit"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "roi"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "redouté"
+        },
+        {
+          "region_id": "8",
+          "text": "partit"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "roi"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "redouté"
+        },
+        {
+          "region_id": "8",
+          "text": "partis"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "roi"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "redouté"
+        },
+        {
+          "region_id": "8",
+          "text": "partis"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_014",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "notaires"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "consultés"
+        },
+        {
+          "region_id": "8",
+          "text": "viendront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "notaires"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "consultés"
+        },
+        {
+          "region_id": "8",
+          "text": "viendront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "notaires"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "consultés"
+        },
+        {
+          "region_id": "8",
+          "text": "viendrons"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "notaires"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "consultés"
+        },
+        {
+          "region_id": "8",
+          "text": "viendrez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_015",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "princesse"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivie"
+        },
+        {
+          "region_id": "8",
+          "text": "partira"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "princesse"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivie"
+        },
+        {
+          "region_id": "8",
+          "text": "partira"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "princesse"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivie"
+        },
+        {
+          "region_id": "8",
+          "text": "partirai"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "princesse"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivie"
+        },
+        {
+          "region_id": "8",
+          "text": "partiras"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_016",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "baronnes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "saluées"
+        },
+        {
+          "region_id": "8",
+          "text": "parleront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "baronnes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "saluées"
+        },
+        {
+          "region_id": "8",
+          "text": "parleront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "baronnes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "saluées"
+        },
+        {
+          "region_id": "8",
+          "text": "parlerons"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "baronnes"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "saluées"
+        },
+        {
+          "region_id": "8",
+          "text": "parlerez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_017",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "aurai"
+        },
+        {
+          "region_id": "7",
+          "text": "embrassé"
+        },
+        {
+          "region_id": "8",
+          "text": "partira"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "auras"
+        },
+        {
+          "region_id": "7",
+          "text": "embrassé"
+        },
+        {
+          "region_id": "8",
+          "text": "partira"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "aurai"
+        },
+        {
+          "region_id": "7",
+          "text": "embrassé"
+        },
+        {
+          "region_id": "8",
+          "text": "partirai"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "auras"
+        },
+        {
+          "region_id": "7",
+          "text": "embrassé"
+        },
+        {
+          "region_id": "8",
+          "text": "partiras"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_018",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "ducs"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "aurons"
+        },
+        {
+          "region_id": "7",
+          "text": "invités"
+        },
+        {
+          "region_id": "8",
+          "text": "viendront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "ducs"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aurez"
+        },
+        {
+          "region_id": "7",
+          "text": "invités"
+        },
+        {
+          "region_id": "8",
+          "text": "viendront"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "ducs"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "aurons"
+        },
+        {
+          "region_id": "7",
+          "text": "invités"
+        },
+        {
+          "region_id": "8",
+          "text": "viendrons"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "ducs"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aurez"
+        },
+        {
+          "region_id": "7",
+          "text": "invités"
+        },
+        {
+          "region_id": "8",
+          "text": "viendrez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_019",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "sœur"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "écoutée"
+        },
+        {
+          "region_id": "8",
+          "text": "partit"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "sœur"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "écoutée"
+        },
+        {
+          "region_id": "8",
+          "text": "partit"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "sœur"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "ai"
+        },
+        {
+          "region_id": "7",
+          "text": "écoutée"
+        },
+        {
+          "region_id": "8",
+          "text": "partis"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "sœur"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "as"
+        },
+        {
+          "region_id": "7",
+          "text": "écoutée"
+        },
+        {
+          "region_id": "8",
+          "text": "partis"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_020",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "sorcières"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "redoutées"
+        },
+        {
+          "region_id": "8",
+          "text": "écoutent"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "sorcières"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "redoutées"
+        },
+        {
+          "region_id": "8",
+          "text": "écoutent"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "sorcières"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avons"
+        },
+        {
+          "region_id": "7",
+          "text": "redoutées"
+        },
+        {
+          "region_id": "8",
+          "text": "écoutons"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "sorcières"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "avez"
+        },
+        {
+          "region_id": "7",
+          "text": "redoutées"
+        },
+        {
+          "region_id": "8",
+          "text": "écoutez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_021",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "caporal"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivi"
+        },
+        {
+          "region_id": "8",
+          "text": "sort"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "caporal"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivi"
+        },
+        {
+          "region_id": "8",
+          "text": "sort"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "caporal"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivi"
+        },
+        {
+          "region_id": "8",
+          "text": "sors"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Le"
+        },
+        {
+          "region_id": "2",
+          "text": "caporal"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "suivi"
+        },
+        {
+          "region_id": "8",
+          "text": "sors"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_022",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "garçons"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "aidés"
+        },
+        {
+          "region_id": "8",
+          "text": "dormaient"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "garçons"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "aidés"
+        },
+        {
+          "region_id": "8",
+          "text": "dormaient"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "garçons"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "aidés"
+        },
+        {
+          "region_id": "8",
+          "text": "dormions"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "garçons"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "aidés"
+        },
+        {
+          "region_id": "8",
+          "text": "dormiez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_023",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "femme"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "aimée"
+        },
+        {
+          "region_id": "8",
+          "text": "partit"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "femme"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "aimée"
+        },
+        {
+          "region_id": "8",
+          "text": "partit"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "femme"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "j'"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "aimée"
+        },
+        {
+          "region_id": "8",
+          "text": "partis"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "La"
+        },
+        {
+          "region_id": "2",
+          "text": "femme"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "tu"
+        },
+        {
+          "region_id": "6",
+          "text": "avais"
+        },
+        {
+          "region_id": "7",
+          "text": "aimée"
+        },
+        {
+          "region_id": "8",
+          "text": "partis"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_024",
+    "phenomenon": "agr_svp",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "match_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "religieuses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "rencontrées"
+        },
+        {
+          "region_id": "8",
+          "text": "prient"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "match_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "religieuses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "rencontrées"
+        },
+        {
+          "region_id": "8",
+          "text": "prient"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_first": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "religieuses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "nous"
+        },
+        {
+          "region_id": "6",
+          "text": "avions"
+        },
+        {
+          "region_id": "7",
+          "text": "rencontrées"
+        },
+        {
+          "region_id": "8",
+          "text": "prions"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ],
+      "mismatch_p_second": [
+        {
+          "region_id": "1",
+          "text": "Les"
+        },
+        {
+          "region_id": "2",
+          "text": "religieuses"
+        },
+        {
+          "region_id": "3",
+          "text": "que"
+        },
+        {
+          "region_id": "4",
+          "text": "vous"
+        },
+        {
+          "region_id": "6",
+          "text": "aviez"
+        },
+        {
+          "region_id": "7",
+          "text": "rencontrées"
+        },
+        {
+          "region_id": "8",
+          "text": "priez"
+        },
+        {
+          "region_id": "9",
+          "text": "."
+        }
+      ]
+    }
+  }
+]

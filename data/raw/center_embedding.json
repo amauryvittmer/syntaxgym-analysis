@@ -1,0 +1,2158 @@
+[
+  {
+    "item_id": "item_001",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "messager"
+        },
+        {
+          "region_id": "verb1",
+          "text": "suit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "court"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "messager"
+        },
+        {
+          "region_id": "verb1",
+          "text": "court"
+        },
+        {
+          "region_id": "verb2",
+          "text": "suit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_002",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "valet"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "verb1",
+          "text": "gronde"
+        },
+        {
+          "region_id": "verb2",
+          "text": "s' enfuit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "valet"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "verb1",
+          "text": "s' enfuit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "gronde"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_003",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "cheval"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "l'"
+        },
+        {
+          "region_id": "np_2",
+          "text": "écuyer"
+        },
+        {
+          "region_id": "verb1",
+          "text": "nourrit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "hennit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "cheval"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "l'"
+        },
+        {
+          "region_id": "np_2",
+          "text": "écuyer"
+        },
+        {
+          "region_id": "verb1",
+          "text": "hennit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "nourrit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_004",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "geôlier"
+        },
+        {
+          "region_id": "verb1",
+          "text": "surveille"
+        },
+        {
+          "region_id": "verb2",
+          "text": "dort"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "geôlier"
+        },
+        {
+          "region_id": "verb1",
+          "text": "dort"
+        },
+        {
+          "region_id": "verb2",
+          "text": "surveille"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_005",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "garde"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "roi"
+        },
+        {
+          "region_id": "verb1",
+          "text": "envoie"
+        },
+        {
+          "region_id": "verb2",
+          "text": "arrive"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "garde"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "roi"
+        },
+        {
+          "region_id": "verb1",
+          "text": "arrive"
+        },
+        {
+          "region_id": "verb2",
+          "text": "envoie"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_006",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "voleur"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "sergent"
+        },
+        {
+          "region_id": "verb1",
+          "text": "suit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "trébuche"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "voleur"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "sergent"
+        },
+        {
+          "region_id": "verb1",
+          "text": "trébuche"
+        },
+        {
+          "region_id": "verb2",
+          "text": "suit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_007",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "duc"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "verb1",
+          "text": "provoque"
+        },
+        {
+          "region_id": "verb2",
+          "text": "recule"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "duc"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "verb1",
+          "text": "recule"
+        },
+        {
+          "region_id": "verb2",
+          "text": "provoque"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_008",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "noble"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paysan"
+        },
+        {
+          "region_id": "verb1",
+          "text": "frappe"
+        },
+        {
+          "region_id": "verb2",
+          "text": "meurt"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "noble"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paysan"
+        },
+        {
+          "region_id": "verb1",
+          "text": "meurt"
+        },
+        {
+          "region_id": "verb2",
+          "text": "frappe"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_009",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "L'"
+        },
+        {
+          "region_id": "np_1",
+          "text": "espion"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "ministre"
+        },
+        {
+          "region_id": "verb1",
+          "text": "cache"
+        },
+        {
+          "region_id": "verb2",
+          "text": "tremble"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "L'"
+        },
+        {
+          "region_id": "np_1",
+          "text": "espion"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "ministre"
+        },
+        {
+          "region_id": "verb1",
+          "text": "tremble"
+        },
+        {
+          "region_id": "verb2",
+          "text": "cache"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_010",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "mousquetaire"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "cardinal"
+        },
+        {
+          "region_id": "verb1",
+          "text": "menace"
+        },
+        {
+          "region_id": "verb2",
+          "text": "s' enfuit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "mousquetaire"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "cardinal"
+        },
+        {
+          "region_id": "verb1",
+          "text": "s' enfuit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "menace"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_011",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "chevalier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "moine"
+        },
+        {
+          "region_id": "verb1",
+          "text": "accompagne"
+        },
+        {
+          "region_id": "verb2",
+          "text": "recule"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "chevalier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "moine"
+        },
+        {
+          "region_id": "verb1",
+          "text": "recule"
+        },
+        {
+          "region_id": "verb2",
+          "text": "accompagne"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_012",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "paysan"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "noble"
+        },
+        {
+          "region_id": "verb1",
+          "text": "observe"
+        },
+        {
+          "region_id": "verb2",
+          "text": "baille"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "paysan"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "noble"
+        },
+        {
+          "region_id": "verb1",
+          "text": "baille"
+        },
+        {
+          "region_id": "verb2",
+          "text": "observe"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_013",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "marchand"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "bourgeois"
+        },
+        {
+          "region_id": "verb1",
+          "text": "salue"
+        },
+        {
+          "region_id": "verb2",
+          "text": "répond"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "marchand"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "bourgeois"
+        },
+        {
+          "region_id": "verb1",
+          "text": "répond"
+        },
+        {
+          "region_id": "verb2",
+          "text": "salue"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_014",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "verb1",
+          "text": "suit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "éternue"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "verb1",
+          "text": "éternue"
+        },
+        {
+          "region_id": "verb2",
+          "text": "suit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_015",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prêtre"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paroissien"
+        },
+        {
+          "region_id": "verb1",
+          "text": "écoute"
+        },
+        {
+          "region_id": "verb2",
+          "text": "arrive"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prêtre"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paroissien"
+        },
+        {
+          "region_id": "verb1",
+          "text": "arrive"
+        },
+        {
+          "region_id": "verb2",
+          "text": "écoute"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_016",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "valet"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "verb1",
+          "text": "gronde"
+        },
+        {
+          "region_id": "verb2",
+          "text": "arrive"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "valet"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "marquis"
+        },
+        {
+          "region_id": "verb1",
+          "text": "arrive"
+        },
+        {
+          "region_id": "verb2",
+          "text": "gronde"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_017",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "malade"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "médecin"
+        },
+        {
+          "region_id": "verb1",
+          "text": "soigne"
+        },
+        {
+          "region_id": "verb2",
+          "text": "recule"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "malade"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "médecin"
+        },
+        {
+          "region_id": "verb1",
+          "text": "recule"
+        },
+        {
+          "region_id": "verb2",
+          "text": "soigne"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_018",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "verb1",
+          "text": "observe"
+        },
+        {
+          "region_id": "verb2",
+          "text": "tousse"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "soldat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "capitaine"
+        },
+        {
+          "region_id": "verb1",
+          "text": "tousse"
+        },
+        {
+          "region_id": "verb2",
+          "text": "observe"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_019",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "voleur"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "juge"
+        },
+        {
+          "region_id": "verb1",
+          "text": "accuse"
+        },
+        {
+          "region_id": "verb2",
+          "text": "réfléchit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "voleur"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "juge"
+        },
+        {
+          "region_id": "verb1",
+          "text": "interrompt"
+        },
+        {
+          "region_id": "verb2",
+          "text": "réfléchit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_020",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "mousquetaire"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "cardinal"
+        },
+        {
+          "region_id": "verb1",
+          "text": "protège"
+        },
+        {
+          "region_id": "verb2",
+          "text": "court"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "mousquetaire"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "cardinal"
+        },
+        {
+          "region_id": "verb1",
+          "text": "court"
+        },
+        {
+          "region_id": "verb2",
+          "text": "protège"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_021",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "cavalier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paysan"
+        },
+        {
+          "region_id": "verb1",
+          "text": "salut"
+        },
+        {
+          "region_id": "verb2",
+          "text": "réfléchit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "cavalier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "paysan"
+        },
+        {
+          "region_id": "verb1",
+          "text": "réfléchit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "salut"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_022",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "noble"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "serviteur"
+        },
+        {
+          "region_id": "verb1",
+          "text": "remercie"
+        },
+        {
+          "region_id": "verb2",
+          "text": "rit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "noble"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "serviteur"
+        },
+        {
+          "region_id": "verb1",
+          "text": "rit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "remercie"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_023",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "geôlier"
+        },
+        {
+          "region_id": "verb1",
+          "text": "emmène"
+        },
+        {
+          "region_id": "verb2",
+          "text": "pue"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "prisonnier"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "geôlier"
+        },
+        {
+          "region_id": "verb1",
+          "text": "pue"
+        },
+        {
+          "region_id": "verb2",
+          "text": "emmène"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_024",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "villageois"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "verb1",
+          "text": "regarde"
+        },
+        {
+          "region_id": "verb2",
+          "text": "baille"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "villageois"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "soldat"
+        },
+        {
+          "region_id": "verb1",
+          "text": "baille"
+        },
+        {
+          "region_id": "verb2",
+          "text": "regarde"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_025",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "magistrat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "scribe"
+        },
+        {
+          "region_id": "verb1",
+          "text": "consulte"
+        },
+        {
+          "region_id": "verb2",
+          "text": "agit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "magistrat"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "scribe"
+        },
+        {
+          "region_id": "verb1",
+          "text": "agit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "consulte"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_026",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "condamné"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "bourreau"
+        },
+        {
+          "region_id": "verb1",
+          "text": "rudoie"
+        },
+        {
+          "region_id": "verb2",
+          "text": "tremble"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "condamné"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "bourreau"
+        },
+        {
+          "region_id": "verb1",
+          "text": "tremble"
+        },
+        {
+          "region_id": "verb2",
+          "text": "rudoie"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_027",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "pilote"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "matelot"
+        },
+        {
+          "region_id": "verb1",
+          "text": "salue"
+        },
+        {
+          "region_id": "verb2",
+          "text": "tousse"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "pilote"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "matelot"
+        },
+        {
+          "region_id": "verb1",
+          "text": "tousse"
+        },
+        {
+          "region_id": "verb2",
+          "text": "salue"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_028",
+    "phenomenon": "center_embedding",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "plaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "roi"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "sénéchal"
+        },
+        {
+          "region_id": "verb1",
+          "text": "consulte"
+        },
+        {
+          "region_id": "verb2",
+          "text": "rit"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ],
+      "implaus": [
+        {
+          "region_id": "intro",
+          "text": "Le"
+        },
+        {
+          "region_id": "np_1",
+          "text": "roi"
+        },
+        {
+          "region_id": "that",
+          "text": "que"
+        },
+        {
+          "region_id": "det_2",
+          "text": "le"
+        },
+        {
+          "region_id": "np_2",
+          "text": "sénéchal"
+        },
+        {
+          "region_id": "verb1",
+          "text": "rit"
+        },
+        {
+          "region_id": "verb2",
+          "text": "consulte"
+        },
+        {
+          "region_id": "Unnamed: 10",
+          "text": "."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,4250 @@
+[
+  {
+    "item_id": "item_001",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "mon frère eût dit"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "son ami"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait confié le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre oncle"
+        },
+        {
+          "region_id": "filler",
+          "text": "lors de le banquet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "ma fille"
+        },
+        {
+          "region_id": "continuation",
+          "text": "en ce doux après-midi d' automne ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "mon frère eût dit"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "son ami"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait confié le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre oncle"
+        },
+        {
+          "region_id": "filler",
+          "text": "lors de le banquet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "ma fille"
+        },
+        {
+          "region_id": "continuation",
+          "text": "en ce doux après-midi d' automne ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "mon frère eût dit"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait confié le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre oncle"
+        },
+        {
+          "region_id": "filler",
+          "text": "lors de le banquet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "ma fille"
+        },
+        {
+          "region_id": "continuation",
+          "text": "en ce doux après-midi d' automne ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "mon frère eût dit"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait confié le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre oncle"
+        },
+        {
+          "region_id": "filler",
+          "text": "lors de le banquet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "ma fille"
+        },
+        {
+          "region_id": "continuation",
+          "text": "en ce doux après-midi d' automne ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_002",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la comtesse ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le chevalier"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait remis la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le messager"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la cour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "alarma"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le roi"
+        },
+        {
+          "region_id": "continuation",
+          "text": "le jour précédent ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la comtesse ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le chevalier"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait remis la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le messager"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la cour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "alarma"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le roi"
+        },
+        {
+          "region_id": "continuation",
+          "text": "le jour précédent ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la comtesse ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait remis la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le messager"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la cour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "alarma"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le roi"
+        },
+        {
+          "region_id": "continuation",
+          "text": "le jour précédent ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la comtesse ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait remis la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le messager"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la cour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "alarma"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le roi"
+        },
+        {
+          "region_id": "continuation",
+          "text": "le jour précédent ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_003",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le cardinal ait indiqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le moine"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné le parchemin"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le garde"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le bureau"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit frémir"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les conseillers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le roi ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le cardinal ait indiqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le moine"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné le parchemin"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le garde"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le bureau"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit frémir"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les conseillers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le roi ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le cardinal ait indiqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné le parchemin"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le garde"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le bureau"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit frémir"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les conseillers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le roi ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le cardinal ait indiqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné le parchemin"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le garde"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le bureau"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit frémir"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les conseillers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le roi ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_004",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la duchesse ait expliqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "l' érudit"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait présenté le manuscrit"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la cour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "changea"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la destinée de le royaume"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour plusieurs années ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la duchesse ait expliqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "l' érudit"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait présenté le manuscrit"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la cour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "changea"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la destinée de le royaume"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour plusieurs années ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la duchesse ait expliqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait présenté le manuscrit"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la cour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "changea"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la destinée de le royaume"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour plusieurs années ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la duchesse ait expliqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait présenté le manuscrit"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la cour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "changea"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la destinée de le royaume"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour plusieurs années ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_005",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le capitaine ait déclaré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le soldat"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait amené le prisonnier"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre père"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la forteresse"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "bouleversa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les gardes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le château ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le capitaine ait déclaré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le soldat"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait amené le prisonnier"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre père"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la forteresse"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "bouleversa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les gardes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le château ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le capitaine ait déclaré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait amené le prisonnier"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre père"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la forteresse"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "bouleversa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les gardes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le château ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le capitaine ait déclaré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait amené le prisonnier"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre père"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la forteresse"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "bouleversa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les gardes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le château ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_006",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la baronne ait confessé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le prêtre"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait entendu le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le capitaine"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la crypte"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "troubla"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le vicomte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le lever de le jour ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la baronne ait confessé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le prêtre"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait entendu le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le capitaine"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la crypte"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "troubla"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le vicomte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le lever de le jour ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la baronne ait confessé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait entendu le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le capitaine"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la crypte"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "troubla"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le vicomte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le lever de le jour ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la baronne ait confessé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait entendu le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le capitaine"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la crypte"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "troubla"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le vicomte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le lever de le jour ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_007",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le marquis ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le notaire"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait modifié les actes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le bureau"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "choqua"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la cour"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lorsque le canon tonna à l' aube ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le marquis ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le notaire"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait modifié les actes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le bureau"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "choqua"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la cour"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lorsque le canon tonna à l' aube ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le marquis ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait modifié les actes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le bureau"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "choqua"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la cour"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lorsque le canon tonna à l' aube ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le marquis ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait modifié les actes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le bureau"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "choqua"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la cour"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lorsque le canon tonna à l' aube ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_008",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la servante ait vu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le médecin"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait prescrit la potion"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le duc"
+        },
+        {
+          "region_id": "filler",
+          "text": "avec réticence"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit rire"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le chambellan"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le roi ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la servante ait vu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le médecin"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait prescrit la potion"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le duc"
+        },
+        {
+          "region_id": "filler",
+          "text": "avec réticence"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit rire"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le chambellan"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le roi ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la servante ait vu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait prescrit la potion"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le duc"
+        },
+        {
+          "region_id": "filler",
+          "text": "avec réticence"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit rire"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le chambellan"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le roi ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la servante ait vu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait prescrit la potion"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le duc"
+        },
+        {
+          "region_id": "filler",
+          "text": "avec réticence"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit rire"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le chambellan"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le roi ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_009",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le prince ait reconnu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le magicien"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait révélé le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le mousquetaire"
+        },
+        {
+          "region_id": "filler",
+          "text": "à minuit"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "effraya"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les habitants"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le royaume ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le prince ait reconnu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le magicien"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait révélé le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le mousquetaire"
+        },
+        {
+          "region_id": "filler",
+          "text": "à minuit"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "effraya"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les habitants"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le royaume ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le prince ait reconnu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait révélé le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le mousquetaire"
+        },
+        {
+          "region_id": "filler",
+          "text": "à minuit"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "effraya"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les habitants"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le royaume ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le prince ait reconnu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait révélé le secret"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le mousquetaire"
+        },
+        {
+          "region_id": "filler",
+          "text": "à minuit"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "effraya"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les habitants"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le royaume ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_010",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la gouvernante ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le valet"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait brisé le miroir"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le roi"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le grenier"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit froncer"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les sourcils de le comte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "avant son départ ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la gouvernante ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le valet"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait brisé le miroir"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le roi"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le grenier"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit froncer"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les sourcils de le comte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "avant son départ ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la gouvernante ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait brisé le miroir"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le roi"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le grenier"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit froncer"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les sourcils de le comte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "avant son départ ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la gouvernante ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait brisé le miroir"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "de le roi"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le grenier"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "fit froncer"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les sourcils de le comte"
+        },
+        {
+          "region_id": "continuation",
+          "text": "avant son départ ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_011",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le duc ait découvert"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le ministre"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait envoyé la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le responsable"
+        },
+        {
+          "region_id": "filler",
+          "text": "de le palais"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les conseillers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dès leur arrivée ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le duc ait découvert"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le ministre"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait envoyé la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le responsable"
+        },
+        {
+          "region_id": "filler",
+          "text": "de le palais"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les conseillers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dès leur arrivée ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le duc ait découvert"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait envoyé la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le responsable"
+        },
+        {
+          "region_id": "filler",
+          "text": "de le palais"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les conseillers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dès leur arrivée ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le duc ait découvert"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait envoyé la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le responsable"
+        },
+        {
+          "region_id": "filler",
+          "text": "de le palais"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les conseillers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dès leur arrivée ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_012",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le comte ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "la princesse"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait envoyé une lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le messager"
+        },
+        {
+          "region_id": "filler",
+          "text": "en secret"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "troubla"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' archevêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour plusieurs années ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le comte ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "la princesse"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait envoyé une lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le messager"
+        },
+        {
+          "region_id": "filler",
+          "text": "en secret"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "troubla"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' archevêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour plusieurs années ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le comte ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait envoyé une lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le messager"
+        },
+        {
+          "region_id": "filler",
+          "text": "en secret"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "troubla"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' archevêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour plusieurs années ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le comte ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait envoyé une lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le messager"
+        },
+        {
+          "region_id": "filler",
+          "text": "en secret"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "troubla"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' archevêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour plusieurs années ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_013",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la vicomtesse ait remarqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "l' espion"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait transmis les plans"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre hôte"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le vestibule"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "déconcerta"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les officiers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à la tombée de la nuit ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la vicomtesse ait remarqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "l' espion"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait transmis les plans"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre hôte"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le vestibule"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "déconcerta"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les officiers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à la tombée de la nuit ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la vicomtesse ait remarqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait transmis les plans"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre hôte"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le vestibule"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "déconcerta"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les officiers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à la tombée de la nuit ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la vicomtesse ait remarqué"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait transmis les plans"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre hôte"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le vestibule"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "déconcerta"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les officiers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à la tombée de la nuit ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_014",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le magistrat ait admis"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le greffier"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné les registres"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chevalier"
+        },
+        {
+          "region_id": "filler",
+          "text": "en secret"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "scandalisa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les notables"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de la capitale ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le magistrat ait admis"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le greffier"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné les registres"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chevalier"
+        },
+        {
+          "region_id": "filler",
+          "text": "en secret"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "scandalisa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les notables"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de la capitale ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le magistrat ait admis"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné les registres"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chevalier"
+        },
+        {
+          "region_id": "filler",
+          "text": "en secret"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "scandalisa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les notables"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de la capitale ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le magistrat ait admis"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné les registres"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chevalier"
+        },
+        {
+          "region_id": "filler",
+          "text": "en secret"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "scandalisa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les notables"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de la capitale ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_015",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le chambellan ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le ménestrel"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait composé la ballade"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre abbé"
+        },
+        {
+          "region_id": "filler",
+          "text": "lors de le banquet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "ravit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la duchesse"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à son réveil ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le chambellan ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le ménestrel"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait composé la ballade"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre abbé"
+        },
+        {
+          "region_id": "filler",
+          "text": "lors de le banquet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "ravit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la duchesse"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à son réveil ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le chambellan ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait composé la ballade"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre abbé"
+        },
+        {
+          "region_id": "filler",
+          "text": "lors de le banquet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "ravit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la duchesse"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à son réveil ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le chambellan ait révélé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait composé la ballade"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre abbé"
+        },
+        {
+          "region_id": "filler",
+          "text": "lors de le banquet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "ravit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la duchesse"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à son réveil ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_016",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la marquise ait affirmé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le bibliothécaire"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait rangé les volumes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre compagnon"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la galerie"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "attira"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' attention de l' évêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand la cloche de le château sonna ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la marquise ait affirmé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le bibliothécaire"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait rangé les volumes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre compagnon"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la galerie"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "attira"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' attention de l' évêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand la cloche de le château sonna ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la marquise ait affirmé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait rangé les volumes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre compagnon"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la galerie"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "attira"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' attention de l' évêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand la cloche de le château sonna ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "la marquise ait affirmé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait rangé les volumes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre compagnon"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la galerie"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "attira"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' attention de l' évêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand la cloche de le château sonna ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_017",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le chevalier ait crié"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "l' héraut"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait annoncé la trêve"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à la population"
+        },
+        {
+          "region_id": "filler",
+          "text": "depuis le balcon"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "détendit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' assemblée"
+        },
+        {
+          "region_id": "continuation",
+          "text": "réunie ce jour ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le chevalier ait crié"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "l' héraut"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait annoncé la trêve"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à la population"
+        },
+        {
+          "region_id": "filler",
+          "text": "depuis le balcon"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "détendit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' assemblée"
+        },
+        {
+          "region_id": "continuation",
+          "text": "réunie ce jour ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le chevalier ait crié"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait annoncé la trêve"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à la population"
+        },
+        {
+          "region_id": "filler",
+          "text": "depuis le balcon"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "détendit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' assemblée"
+        },
+        {
+          "region_id": "continuation",
+          "text": "réunie ce jour ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le chevalier ait crié"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait annoncé la trêve"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à la population"
+        },
+        {
+          "region_id": "filler",
+          "text": "depuis le balcon"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "détendit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' assemblée"
+        },
+        {
+          "region_id": "continuation",
+          "text": "réunie ce jour ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_018",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le secrétaire ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le greffier"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le prétoire"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "intrigua"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les membres"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le tribunal ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le secrétaire ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le greffier"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le prétoire"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "intrigua"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les membres"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le tribunal ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le secrétaire ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le prétoire"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "intrigua"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les membres"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le tribunal ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le secrétaire ait su"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait donné la lettre"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le chancelier"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le prétoire"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "intrigua"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les membres"
+        },
+        {
+          "region_id": "continuation",
+          "text": "de le tribunal ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_019",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le prévôt ait déclaré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le forgeron"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait forgé les chaînes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre prévôt"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans son atelier"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "impressionna"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le tribunal"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand la cloche de la chapelle sonna ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le prévôt ait déclaré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le forgeron"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait forgé les chaînes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre prévôt"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans son atelier"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "impressionna"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le tribunal"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand la cloche de la chapelle sonna ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le prévôt ait déclaré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait forgé les chaînes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre prévôt"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans son atelier"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "impressionna"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le tribunal"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand la cloche de la chapelle sonna ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le prévôt ait déclaré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait forgé les chaînes"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre prévôt"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans son atelier"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "impressionna"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le tribunal"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand la cloche de la chapelle sonna ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_020",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le mage ait soutenu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le disciple"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait récité l' incantation"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre protecteur"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la tour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "rassura"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la reine"
+        },
+        {
+          "region_id": "continuation",
+          "text": "après le cri dans l' escalier ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le mage ait soutenu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le disciple"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait récité l' incantation"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre protecteur"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la tour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "rassura"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la reine"
+        },
+        {
+          "region_id": "continuation",
+          "text": "après le cri dans l' escalier ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le mage ait soutenu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait récité l' incantation"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre protecteur"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la tour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "rassura"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la reine"
+        },
+        {
+          "region_id": "continuation",
+          "text": "après le cri dans l' escalier ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le mage ait soutenu"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait récité l' incantation"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à notre protecteur"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la tour"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "rassura"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "la reine"
+        },
+        {
+          "region_id": "continuation",
+          "text": "après le cri dans l' escalier ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_021",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le capitaine ait affirmé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le soldat"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait escaladé les remparts"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le général"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la nuit"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' assemblée"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lorsque les flambeaux s' éteignirent ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le capitaine ait affirmé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le soldat"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait escaladé les remparts"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le général"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la nuit"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' assemblée"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lorsque les flambeaux s' éteignirent ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le capitaine ait affirmé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait escaladé les remparts"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le général"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la nuit"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' assemblée"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lorsque les flambeaux s' éteignirent ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le capitaine ait affirmé"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait escaladé les remparts"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le général"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans la nuit"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "surprit"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' assemblée"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lorsque les flambeaux s' éteignirent ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_022",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le conseiller ait mentionné"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le traître"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait modifié le testament"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à l' intendant"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le cabinet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "révolta"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le roi"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lors de l' audience ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le conseiller ait mentionné"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le traître"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait modifié le testament"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à l' intendant"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le cabinet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "révolta"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le roi"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lors de l' audience ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le conseiller ait mentionné"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait modifié le testament"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à l' intendant"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le cabinet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "révolta"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le roi"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lors de l' audience ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "le conseiller ait mentionné"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait modifié le testament"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à l' intendant"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le cabinet"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "révolta"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "le roi"
+        },
+        {
+          "region_id": "continuation",
+          "text": "lors de l' audience ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_023",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "l' espion ait rapporté"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le messager"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait trahi la mission"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le duc"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans son salon"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "étonna"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les officiers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand le couvre-feu tomba ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "l' espion ait rapporté"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le messager"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait trahi la mission"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le duc"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans son salon"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "étonna"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les officiers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand le couvre-feu tomba ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "l' espion ait rapporté"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait trahi la mission"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le duc"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans son salon"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "étonna"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les officiers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand le couvre-feu tomba ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "l' espion ait rapporté"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait trahi la mission"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le duc"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans son salon"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "étonna"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "les officiers"
+        },
+        {
+          "region_id": "continuation",
+          "text": "quand le couvre-feu tomba ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_024",
+    "phenomenon": "ldd-filler-gap-hierarchy",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "what_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "l' abbé ait assuré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le novice"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait volé le manuscrit"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le bibliothécaire"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le cloître"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "scandalisa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' archevêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le lever de le soleil ."
+        }
+      ],
+      "that_nogap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "l' abbé ait assuré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "le novice"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait volé le manuscrit"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le bibliothécaire"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le cloître"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "scandalisa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' archevêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le lever de le soleil ."
+        }
+      ],
+      "what_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "l' abbé ait assuré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "qui"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait volé le manuscrit"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le bibliothécaire"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le cloître"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "scandalisa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' archevêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le lever de le soleil ."
+        }
+      ],
+      "that_subjgap": [
+        {
+          "region_id": "prefix",
+          "text": "Le fait que"
+        },
+        {
+          "region_id": "subj_subj",
+          "text": "l' abbé ait assuré"
+        },
+        {
+          "region_id": "subj_wh",
+          "text": "que"
+        },
+        {
+          "region_id": "eval_gap",
+          "text": "nan"
+        },
+        {
+          "region_id": "dobj",
+          "text": "avait volé le manuscrit"
+        },
+        {
+          "region_id": "subject_gap",
+          "text": "à le bibliothécaire"
+        },
+        {
+          "region_id": "filler",
+          "text": "dans le cloître"
+        },
+        {
+          "region_id": "matrix_verb",
+          "text": "scandalisa"
+        },
+        {
+          "region_id": "matrix_gap",
+          "text": "l' archevêque"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le lever de le soleil ."
+        }
+      ]
+    }
+  }
+]

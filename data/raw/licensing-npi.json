@@ -1,0 +1,2330 @@
+[
+  {
+    "item_id": "item_001",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Cela"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "intéresse"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans ce village ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Cela"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "intéresse"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans ce village ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Cela"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "intéresse"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelqu' un"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans ce village ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Cela"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "intéresse"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelqu' un"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans ce village ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_002",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vu un tel spectacle ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vu un tel spectacle ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a"
+        },
+        {
+          "region_id": "npi",
+          "text": "déjà"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vu un tel spectacle ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a"
+        },
+        {
+          "region_id": "npi",
+          "text": "déjà"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vu un tel spectacle ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_003",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons besoin de"
+        },
+        {
+          "region_id": "npi",
+          "text": "rien"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour commencer ce travail ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons besoin de"
+        },
+        {
+          "region_id": "npi",
+          "text": "rien"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour commencer ce travail ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons besoin de"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour commencer ce travail ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons besoin de"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pour commencer ce travail ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_004",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "le trouve"
+        },
+        {
+          "region_id": "npi",
+          "text": "nulle part"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans cette maison ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "le trouve"
+        },
+        {
+          "region_id": "npi",
+          "text": "nulle part"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans cette maison ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "le trouve"
+        },
+        {
+          "region_id": "npi",
+          "text": "partout"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans cette maison ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "le trouve"
+        },
+        {
+          "region_id": "npi",
+          "text": "partout"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans cette maison ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_005",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "me téléphone"
+        },
+        {
+          "region_id": "npi",
+          "text": "plus jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "depuis qu' il a déménagé ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "me téléphone"
+        },
+        {
+          "region_id": "npi",
+          "text": "plus jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "depuis qu' il a déménagé ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "me téléphone"
+        },
+        {
+          "region_id": "npi",
+          "text": "toujours"
+        },
+        {
+          "region_id": "continuation",
+          "text": "depuis qu' il a déménagé ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "me téléphone"
+        },
+        {
+          "region_id": "npi",
+          "text": "toujours"
+        },
+        {
+          "region_id": "continuation",
+          "text": "depuis qu' il a déménagé ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_006",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "oubliera"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "l' impression qu' il m' a faite ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "oubliera"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "l' impression qu' il m' a faite ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "oubliera"
+        },
+        {
+          "region_id": "npi",
+          "text": "bientôt"
+        },
+        {
+          "region_id": "continuation",
+          "text": "l' impression qu' il m' a faite ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "oubliera"
+        },
+        {
+          "region_id": "npi",
+          "text": "bientôt"
+        },
+        {
+          "region_id": "continuation",
+          "text": "l' impression qu' il m' a faite ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_007",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "hier ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "hier ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelqu' un"
+        },
+        {
+          "region_id": "continuation",
+          "text": "hier ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelqu' un"
+        },
+        {
+          "region_id": "continuation",
+          "text": "hier ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_008",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a vu"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "visiteur lundi ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a vu"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "visiteur lundi ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a vu"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs"
+        },
+        {
+          "region_id": "continuation",
+          "text": "visiteurs lundi ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a vu"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs"
+        },
+        {
+          "region_id": "continuation",
+          "text": "visiteurs lundi ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_009",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans le couloir ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans le couloir ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs personnes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans le couloir ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs personnes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "dans le couloir ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_010",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vu cet homme ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vu cet homme ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a"
+        },
+        {
+          "region_id": "npi",
+          "text": "déjà"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vu cet homme ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a"
+        },
+        {
+          "region_id": "npi",
+          "text": "déjà"
+        },
+        {
+          "region_id": "continuation",
+          "text": "vu cet homme ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_011",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons pas pris"
+        },
+        {
+          "region_id": "npi",
+          "text": "quoi que ce soit"
+        },
+        {
+          "region_id": "continuation",
+          "text": "sur la table ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons pas pris"
+        },
+        {
+          "region_id": "npi",
+          "text": "quoi que ce soit"
+        },
+        {
+          "region_id": "continuation",
+          "text": "sur la table ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons pris"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "sur la table ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons pris"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "sur la table ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_012",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a été vu par"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "hier ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a été vu par"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "hier ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a été vu par"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelqu' un"
+        },
+        {
+          "region_id": "continuation",
+          "text": "hier ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a été vu par"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelqu' un"
+        },
+        {
+          "region_id": "continuation",
+          "text": "hier ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_013",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Tu"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "as lu"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "livre sur ce sujet ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Tu"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "as lu"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "livre sur ce sujet ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Tu"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "as lu"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs"
+        },
+        {
+          "region_id": "continuation",
+          "text": "livres sur ce sujet ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Tu"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "as lu"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs"
+        },
+        {
+          "region_id": "continuation",
+          "text": "livres sur ce sujet ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_014",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a consulté"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "médecin ni pharmacien ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a consulté"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "médecin ni pharmacien ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a consulté"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs"
+        },
+        {
+          "region_id": "continuation",
+          "text": "médecins et pharmaciens ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a consulté"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs"
+        },
+        {
+          "region_id": "continuation",
+          "text": "médecins et pharmaciens ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_015",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons obtenu"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucune"
+        },
+        {
+          "region_id": "continuation",
+          "text": "réponse de leur part ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons obtenu"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucune"
+        },
+        {
+          "region_id": "continuation",
+          "text": "réponse de leur part ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons obtenu"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelques"
+        },
+        {
+          "region_id": "continuation",
+          "text": "réponses de leur part ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons obtenu"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelques"
+        },
+        {
+          "region_id": "continuation",
+          "text": "réponses de leur part ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_016",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "va"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "comprendre ce texte ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "va"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "comprendre ce texte ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "va"
+        },
+        {
+          "region_id": "npi",
+          "text": "bientôt"
+        },
+        {
+          "region_id": "continuation",
+          "text": "comprendre ce texte ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "va"
+        },
+        {
+          "region_id": "npi",
+          "text": "bientôt"
+        },
+        {
+          "region_id": "continuation",
+          "text": "comprendre ce texte ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_017",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a parlé à"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pendant la fête ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a parlé à"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pendant la fête ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a parlé à"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelqu' un"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pendant la fête ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a parlé à"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelqu' un"
+        },
+        {
+          "region_id": "continuation",
+          "text": "pendant la fête ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_018",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle est partie"
+        },
+        {
+          "region_id": "licensor",
+          "text": "sans"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "dire"
+        },
+        {
+          "region_id": "npi",
+          "text": "quoi que ce soit"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à ses collègues ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle est partie"
+        },
+        {
+          "region_id": "licensor",
+          "text": "en"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "disant"
+        },
+        {
+          "region_id": "npi",
+          "text": "quoi que ce soit"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à ses collègues ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle est partie"
+        },
+        {
+          "region_id": "licensor",
+          "text": "sans"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "dire"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à ses collègues ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle est partie"
+        },
+        {
+          "region_id": "licensor",
+          "text": "en"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "disant"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à ses collègues ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_019",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons parlé de"
+        },
+        {
+          "region_id": "npi",
+          "text": "rien"
+        },
+        {
+          "region_id": "continuation",
+          "text": "avec lui ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons parlé de"
+        },
+        {
+          "region_id": "npi",
+          "text": "rien"
+        },
+        {
+          "region_id": "continuation",
+          "text": "avec lui ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons parlé de"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "avec lui ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Nous"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "avons parlé de"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "avec lui ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_020",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Cela"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "pose"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "problème pour moi ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Cela"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "pose"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "problème pour moi ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Cela"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "pose"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelques"
+        },
+        {
+          "region_id": "continuation",
+          "text": "problèmes pour moi ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Cela"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "pose"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelques"
+        },
+        {
+          "region_id": "continuation",
+          "text": "problèmes pour moi ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_021",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "voudrais"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "faire ça ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "voudrais"
+        },
+        {
+          "region_id": "npi",
+          "text": "jamais"
+        },
+        {
+          "region_id": "continuation",
+          "text": "faire ça ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "licensor",
+          "text": "ne"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "voudrais"
+        },
+        {
+          "region_id": "npi",
+          "text": "toujours"
+        },
+        {
+          "region_id": "continuation",
+          "text": "faire ça ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Je"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "voudrais"
+        },
+        {
+          "region_id": "npi",
+          "text": "toujours"
+        },
+        {
+          "region_id": "continuation",
+          "text": "faire ça ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_022",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le bal ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "personne"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le bal ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs personnes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le bal ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Elle"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a rencontré"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs personnes"
+        },
+        {
+          "region_id": "continuation",
+          "text": "à le bal ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_023",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "On"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a imaginé"
+        },
+        {
+          "region_id": "npi",
+          "text": "rien de tel"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce jour là ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "On"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a imaginé"
+        },
+        {
+          "region_id": "npi",
+          "text": "rien de tel"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce jour là ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "On"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a imaginé"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce jour là ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "On"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a imaginé"
+        },
+        {
+          "region_id": "npi",
+          "text": "quelque chose"
+        },
+        {
+          "region_id": "continuation",
+          "text": "ce jour là ."
+        }
+      ]
+    }
+  },
+  {
+    "item_id": "item_024",
+    "phenomenon": "licensing-npi",
+    "critical_region": [
+      "tbd"
+    ],
+    "conditions": {
+      "neg_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a trouvé"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "refuge dans la ville ."
+        }
+      ],
+      "pos_neg.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a trouvé"
+        },
+        {
+          "region_id": "npi",
+          "text": "aucun"
+        },
+        {
+          "region_id": "continuation",
+          "text": "refuge dans la ville ."
+        }
+      ],
+      "neg_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "n'"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a trouvé"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs"
+        },
+        {
+          "region_id": "continuation",
+          "text": "refuges dans la ville ."
+        }
+      ],
+      "pos_pos.npi": [
+        {
+          "region_id": "np",
+          "text": "Il"
+        },
+        {
+          "region_id": "licensor",
+          "text": "nan"
+        },
+        {
+          "region_id": "matrix_v",
+          "text": "a trouvé"
+        },
+        {
+          "region_id": "npi",
+          "text": "plusieurs"
+        },
+        {
+          "region_id": "continuation",
+          "text": "refuges dans la ville ."
+        }
+      ]
+    }
+  }
+]
