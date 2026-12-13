@@ -1,5 +1,7 @@
 # Center embedding en français : structure ou raccourci lexical ?
 
+<br><br>
+
 ## 1. Question et hypothèses
 
 Le score élevé des modèles en center embedding français (91,07 % pour Pagnol-XL dans SyntaxGymFR) vient-il d'une analyse de la structure, ou d'un raccourci lexical (fréquence de la paire de verbes, transitivité) ?
@@ -22,6 +24,8 @@ Les six conditions (illustratif) :
 
 Décompte : 8 phrases par lot (chaque témoin compte deux phrases), soit 960 phrases et 360 paires minimales par modèle.
 
+<br><br>
+
 ## 2. Vue d'ensemble
 
 ```mermaid
@@ -34,6 +38,8 @@ flowchart TD
     F --> G["7. Calcul du surprisal des 16 modèles<br/>results/raw_outputs"]
     G --> H["8. Analyse et figures<br/>mesures de base, puis comparaisons"]
 ```
+
+<br><br>
 
 ## 3. Structure du dépôt
 
@@ -56,6 +62,8 @@ center-embedding-fr/
 ```
 
 Règle : `raw/` n'est jamais modifié, `work/` se reconstruit par script, `raw_outputs/` n'est jamais retouché (l'analyse repart toujours de ces fichiers).
+
+<br><br>
 
 ## 4. Étapes
 
