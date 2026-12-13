@@ -1,13 +1,17 @@
-# Center embedding en français : structure ou raccourci lexical ?
-
-<br><br>
+# Center embedding en français : représentation syntaxique ou astuce statistique ?
 
 ## 1. Question et hypothèses
 
-Le score élevé des modèles en center embedding français (91,07 % pour Pagnol-XL dans SyntaxGymFR) vient-il d'une analyse de la structure, ou d'un raccourci lexical (fréquence de la paire de verbes, transitivité) ?
+Le score élevé des modèles en center embedding français (91,07 % pour Pagnol-XL dans SyntaxGymFR) vient-il d'une représentation syntaxique, ou d'une astuce statistique (fréquence de la paire de verbes, transitivité) ?
 
-- **H1.** L'effet d'ordre en condition enchâssée persiste dans les deux jeux de contrôle (fréquence faible mais juste, transitivité) : c'est de la structure.
-- **H2.** Le critère à deux conditions de SyntaxGymFR surestime la compétence par rapport au design complet à six conditions.
+- **H1 : les modèles comprennent la structure, ils ne trichent pas avec un raccourci.** L'effet d'ordre (surprisal du verbe dans la phrase fausse moins phrase correcte, en bits) reste positif dans les deux jeux de contrôle. S'il tombe près de 0 dans un contrôle, le modèle utilisait ce raccourci.
+
+  | Effet d'ordre (valeurs fictives) | Principal | Fréquence | Transitivité | Conclusion |
+  |---|---|---|---|---|
+  | Modèle A | +3,0 | +2,8 | +3,1 | Il comprend la structure. |
+  | Modèle B | +3,0 | +2,7 | +0,2 | Raccourci de transitivité. |
+
+- **H2 : le 91,07 % de SyntaxGymFR est trop optimiste.** Le score baisse avec nos six conditions. Étape 5 : on vérifie que notre protocole retrouve 91,07 %. Étape 8a : on compare le score à deux conditions et le score à six conditions.
 
 Les six conditions (illustratif) :
 
