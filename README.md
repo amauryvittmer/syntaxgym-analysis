@@ -1,179 +1,169 @@
-# Center embedding en français : représentation syntaxique ou astuce statistique ?
+# Center embedding en français : le score SyntaxGymFR se généralise-t-il à des modèles plus récents ?
+
+---
 
 ## 1. Question et hypothèses
 
-Le score élevé des modèles en center embedding français (91,07 % pour Pagnol-XL dans SyntaxGymFR) vient-il d'une représentation syntaxique, ou d'une astuce statistique (fréquence de la paire de verbes, transitivité) ?
+**Question.** Bladier et al. (SyntaxGymFR) rapportent 91,07 % pour Pagnol-XL en center embedding. Ce niveau de performance se retrouve-t-il, ou se dépasse-t-il, avec des modèles publiés **après** ceux du papier (le plus récent du papier est Llama-3.1-8B, juillet 2024) ?
 
-- **H1 : les modèles comprennent la structure, ils ne trichent pas avec un raccourci.** L'effet d'ordre (surprisal du verbe dans la phrase fausse moins phrase correcte, en bits) reste positif dans les deux jeux de contrôle. S'il tombe près de 0 dans un contrôle, le modèle utilisait ce raccourci.
+**Hypothèses.**
 
-  | Effet d'ordre (valeurs fictives) | Principal | Fréquence | Transitivité | Conclusion |
-  |---|---|---|---|---|
-  | Modèle A | +3,0 | +2,8 | +3,1 | Il comprend la structure. |
-  | Modèle B | +3,0 | +2,7 | +0,2 | Raccourci de transitivité. |
+- **H1 (validation du pipeline).** Notre code retrouve, pour un modèle ancre du papier, le score publié. Sans cela, aucun résultat sur les nouveaux modèles n'est interprétable.
+- **H2 (récence).** Les modèles récents obtiennent une accuracy au moins égale à celle des modèles du papier de même catégorie.
 
-- **H2 : le 91,07 % de SyntaxGymFR est trop optimiste.** Le score baisse avec nos six conditions. Étape 5 : on vérifie que notre protocole retrouve 91,07 %. Étape 8a : on compare le score à deux conditions et le score à six conditions.
+**Pourquoi ces modèles.** Règle de sélection unique : *publié après tous les modèles du papier*. Deux modèles par catégorie, plus un modèle du papier gardé comme ancre.
 
-Les six conditions (illustratif) :
+**Limite assumée.** 28 items : un écart de quelques points entre deux modèles n'est pas interprétable. Tous les résultats sont rapportés avec des intervalles de confiance, sans classement fin des modèles.
 
-| | Court | Long | Témoin |
-|---|---|---|---|
-| **Apparié** (chaque verbe avec le nom qui lui convient) | Le bijou que le voleur dérobe brille. | Le bijou que le voleur au masque noir dérobe brille. | Le voleur dérobe. / Le bijou brille. |
-| **Non apparié** (les deux verbes permutés) | \*Le bijou que le voleur brille dérobe. | \*Le bijou que le voleur au masque noir brille dérobe. | Le voleur brille. / Le bijou dérobe. |
+---
 
-**Trois jeux de 40 lots** (120 lots au total), chacun passant par les six conditions :
+## 2. Structure du dépôt
 
-1. **Principal** : paires de verbes plausibles.
-2. **Fréquence faible mais juste (contrôle)** : l'ordre des deux verbes de la phrase appariée est moins fréquent que l'ordre inverse dans Wikipédia, donc la fréquence ne favorise pas la bonne réponse.
-3. **Transitivité (contrôle)** : deux verbes à objet facultatif (qui s'emploient aussi sans objet), pour que le verbe final sans objet ne signale pas la phrase non appariée.
-
-Décompte : 8 phrases par lot (chaque témoin compte deux phrases), soit 960 phrases et 360 paires minimales par modèle.
-
-<br><br>
-
-## 2. Vue d'ensemble
-
-```mermaid
-flowchart TD
-    A["1. Collecte<br/>data/raw"] --> B["2. Prétraitement<br/>data/work"]
-    B --> C["3. Construction et validation<br/>des 120 lots"]
-    C --> D["4. Génération des phrases<br/>data/work"]
-    D --> E["5. Reproduction des scores publiés"]
-    E --> F["6. Baselines n-gramme"]
-    F --> G["7. Calcul du surprisal des 16 modèles<br/>results/raw_outputs"]
-    G --> H["8. Analyse et figures<br/>mesures de base, puis comparaisons"]
 ```
-
-<br><br>
-
-## 3. Structure du dépôt
-
-```text
-center-embedding-fr/
+center-embedding-fr-micro/
 ├── README.md
+├── requirements.txt
 ├── data/
-│   ├── raw/               
-│   └── work/              # corpus nettoyés, liste des verbes, fréquences des paires,
-│                          # modèles n-gramme, lots validés, phrases générées
+│   ├── raw/               # items SyntaxGymFR, evaluation_formulas.json, résultats publiés
+│   └── work/              # items convertis au format interne
 ├── src/
-│   ├── corpus/            # nettoyage des textes, puis extraction des verbes
-│   ├── items/             # construction des lots et génération des phrases
-│   ├── scoring/           # surprisal des modèles et des n-grammes
-│   └── analysis/          # mesures de base, comparaisons, statistiques
+│   ├── items/             # chargement et mise en forme des 28 items
+│   ├── scoring/           # surprisal : autorégressifs, masqués (pseudo-vraisemblance)
+│   └── analysis/          # accuracy, intervalles de confiance, comparaisons
 └── results/
     ├── raw_outputs/       # surprisal par token, un fichier par modèle
     ├── tables/
     └── figures/
 ```
 
-Règle : `raw/` n'est jamais modifié, `work/` se reconstruit par script, `raw_outputs/` n'est jamais retouché (l'analyse repart toujours de ces fichiers).
+**Règle.** `raw/` n'est jamais modifié, `work/` se reconstruit par script, `raw_outputs/` n'est jamais retouché (l'analyse repart toujours de ces fichiers).
 
-<br><br>
+---
+
+## 3. Comment ça marche, en 4 phrases
+
+1. Un **item** = deux phrases presque identiques : une normale (`plaus`) et une où deux mots sont inversés (`implaus`). Les phrases sont découpées en **régions** numérotées.
+2. Un modèle de langue donne, pour chaque mot, un **surprisal** (à quel point le mot est surprenant, en bits). On additionne les surprisals des régions qui comptent (par exemple les régions 6 et 7, les deux verbes).
+3. L'item est **réussi** si le modèle est moins surpris par la phrase normale que par la phrase inversée.
+4. L'**accuracy** d'un modèle = nombre d'items réussis / 28. C'est ce chiffre qu'on compare au score publié (91,07 % pour Pagnol-XL).
+
+**Exemple (format SyntaxGym anglais, les items français suivent la même logique).**
+
+| Condition | Régions 1 à 7 | Régions comptées |
+|---|---|---|
+| `plaus` | The · painting · that · the · artist · painted · deteriorated | 6 + 7 |
+| `implaus` | The · painting · that · the · artist · deteriorated · painted | 6 + 7 |
+
+La formule de l'item est du type : `(6;plaus) + (7;plaus) < (6;implaus) + (7;implaus)`. La vraie formule pour SyntaxGymFR est dans `evaluation_formulas.json` : c'est elle qui fait foi.
+
+---
 
 ## 4. Étapes
 
-### Étape 1 : collecte (`data/raw/`)
+### Étape 1 : collecte
 
-| Donnée | Où la récupérer |
-|---|---|
-| Dump Wikipédia français (noter la date du dump) | https://dumps.wikimedia.org/frwiki/ |
-| Romans de Dumas, Flaubert, Hugo, Proust, Zola | https://fr.wikisource.org, https://www.gutenberg.org, https://gallica.bnf.fr |
-| Items et résultats de SyntaxGymFR (épingler un commit précis) | https://github.com/TaniaBladier/SyntaxGymFR |
-| Étude originale (gabarit des conditions) | https://arxiv.org/abs/1906.04068 |
-| Modèles | https://huggingface.co |
+**Entrée :** rien. **Sortie :** `data/raw/` rempli.
+
+- [ ] Cloner SyntaxGymFR : https://github.com/TaniaBladier/SyntaxGymFR et copier les fichiers dans `data/raw/`
+- [ ] Repérer le fichier des items `center_embedding` (28 items), `evaluation_formulas.json` et `results_LLMs.ods`
+- [ ] Ouvrir `results_LLMs.ods` et relever les scores publiés en `center_embedding` (91,07 % pour Pagnol-XL)
+- [ ] Choisir l'**ancre** : un modèle du papier avec un score publié, assez petit pour tourner sur ta machine
+- [ ] Ouvrir `evaluation_formulas.json` et noter noir sur blanc : quelles régions sont sommées, et combien de comparaisons comptent par item (91,07 % = 51/56 suggère 2 par item)
 
 ### Étape 2 : prétraitement
 
-Deux opérations distinctes, dans cet ordre :
+**Entrée :** le fichier d'items dans `data/raw/`. **Sortie :** `data/work/items.jsonl`, 56 lignes (28 items × 2 conditions). Script : `src/items/load_items.py`.
 
-1. **Nettoyage** (les deux corpus) : retirer ce qui n'est pas du texte courant (balisage et tableaux de Wikipédia, en-têtes, notes et licences des romans), normaliser les caractères, segmenter en phrases.
-2. **Extraction des verbes** (corpus littéraire seulement) : lemmatiser et étiqueter avec un analyseur du français dont la version est fixée, puis lister chaque verbe avec son lemme et sa transitivité.
+Le prétraitement ne nettoie rien : il met les items dans un format simple, une ligne par phrase.
 
-Puis calculer sur le dump Wikipédia la fréquence de chaque paire de verbes (formes exactes) dans les deux ordres ; elle sert notamment à créer le jeu "fréquence faible mais juste".
+- [ ] Lire le fichier d'items `center_embedding`
+- [ ] Pour chaque item et chaque condition, écrire une ligne avec : `item_id`, `condition`, `phrase`, `regions` (liste de mots, dans l'ordre), `regions_comptees` (les numéros de régions de la formule)
+- [ ] Vérifier : 56 lignes ; les régions recollées redonnent la phrase ; les régions comptées existent dans chaque phrase
+- [ ] Ouvrir le fichier produit et relire à la main 2 ou 3 lignes
 
-Remarque : corpus littéraire sert à choisir les verbes, tandis que le dump Wikipédia sert à mesurer leurs fréquences seulement (seulement!!).
+```
+pour chaque item:
+    pour chaque condition (plaus, implaus):
+        ecrire {item_id, condition, phrase, regions, regions_comptees}
+verifier len(lignes) == 56
+```
 
-### Étape 3 : construction et validation des lots
+### Étape 3 : sélection des modèles
 
-Un lot est composé de deux noms (avec leur déterminant), un verbe transitif, un verbe intransitif et un complément pour la version longue.
+**Entrée :** rien. **Sortie :** liste figée ci-dessous, avec la révision (hash) notée au téléchargement.
 
-**Choix des paires candidates.** Partir des verbes du corpus littéraire, demander à un modèle de langue de proposer des lots plausibles (un nom qui convient à chaque verbe), puis ne garder que ceux que les linguistes valident.
-
-**Exemples de lots complets** :
-
-| Champ | Principal | Fréquence faible mais juste (contrôle) | Transitivité (contrôle) |
+| Catégorie | Modèle | Identifiant HF | Taille retenue |
 |---|---|---|---|
-| Nom 1 | le bijou | la lettre | le tonnerre |
-| Nom 2 | le voleur | le notaire | l'enfant |
-| Verbe transitif | dérobe | rédige | guette (objet facultatif) |
-| Verbe intransitif | brille | arrive | gronde (objet facultatif) |
-| Complément long | au masque noir | de la ville voisine | au regard inquiet |
-| Animation des noms | bijou : inanimé, voleur : animé | lettre : inanimé, notaire : animé | tonnerre : inanimé, enfant : animé |
-| Ambiguïté lexicale | aucune | aucune | aucune |
-| Condition propre au jeu | aucune | f(« rédige arrive ») < f(« arrive rédige ») dans Wikipédia, à calculer à l'étape 2 | « L'enfant guette. » et « Le tonnerre gronde. » sont des phrases complètes : les deux verbes s'emploient sans objet |
+| Autorégressif français | Lucie-7B | `OpenLLM-France/Lucie-7B` | 7B |
+| Autorégressif français | Gaperon | `almanach/Gaperon-1125-8B` | 8B |
+| Autorégressif multilingue | Qwen3 | `Qwen/Qwen3-1.7B-Base` | 1,7B |
+| Autorégressif multilingue | Gemma 3 | `google/gemma-3-1b-pt` | 1B |
+| Masqué français | CamemBERTv2 | `almanach/camembertv2-base` | base (~0,1B) |
+| Masqué français | ModernCamemBERT | `almanach/moderncamembert-base` | base |
+| Masqué multilingue | EuroBERT | `EuroBERT/EuroBERT-210m` | 210M |
+| Masqué multilingue | mmBERT | `jhu-clsp/mmBERT-base` | base (307M) |
 
-**Jeux de contrôle** (à créer en plus du jeu principal) :
+- [ ] Accepter la licence de Gemma 3 sur Hugging Face
+- [ ] Noter pour chaque modèle la révision (hash du commit) téléchargée
 
-- *Fréquence faible mais juste (contrôle)* : parmi les paires candidates, garder celles où l'ordre apparié est moins fréquent que l'ordre inverse dans Wikipédia (formes exactes ; exclure les paires absentes dans les deux ordres).
-- *Transitivité (contrôle)* : on vérifie qu'un modèle ne choisit pas la phrase appariée simplement parce qu'elle se termine par un verbe qui n'attend pas d'objet. Pour cela, choisir deux verbes qui s'emploient aussi sans objet. Exemple : « Le soldat guette. » est une phrase complète (comme « Le soldat guette l'ennemi. »), alors que « \*Le soldat saisit. » ne l'est pas : *guette* convient, *saisit* non.
+### Étape 4 : surprisal et score sur l'ancre (validation du pipeline)
 
-Relecture et validation des lots par les linguistes.
+**Entrée :** `data/work/items.jsonl` + l'ancre. **Sortie :** `results/raw_outputs/<ancre>.jsonl` + son accuracy, comparée au score publié. Scripts : `src/scoring/surprisal_ar.py`, `src/analysis/accuracy.py`.
 
-### Étape 4 : génération des phrases
+- [ ] Écrire le calcul du surprisal (pseudo-code ci-dessous) et le lancer sur les 56 phrases avec l'ancre
+- [ ] Sommer les surprisals des tokens de chaque région, puis des régions comptées
+- [ ] Appliquer la formule : l'item est réussi si la phrase `plaus` est moins surprenante que `implaus`
+- [ ] Calculer l'accuracy et la comparer au score publié de l'ancre
+- [ ] Si l'écart est important, vérifier dans l'ordre : token de début (BOS), tokenisation (espace initial, majuscules), précision numérique, découpage en régions
 
-Un script remplit des gabarits avec les mots de chaque lot. Aucun modèle de langue n'intervient.
+```
+# modèle autorégressif
+tokens = tokenizer(phrase)                  # avec BOS
+probas = modele(tokens)
+surprisal[i] = -log2( P(token_i | tokens avant i) )
+region_surprisal[r] = somme des surprisal[i] des tokens du mot de la région r
 
-{GN1} et {GN2} sont les groupes nominaux du lot, avec leur déterminant (« le bijou », « la lettre »).
+# score d'un item
+s_plaus   = somme region_surprisal sur regions_comptees (plaus)
+s_implaus = somme region_surprisal sur regions_comptees (implaus)
+reussi    = s_plaus < s_implaus
+accuracy  = nb_reussis / 28
+```
 
-| Condition | Gabarit |
-|---|---|
-| Court, apparié | {GN1} que {GN2} {Vtrans} {Vintrans}. |
-| Court, non apparié | {GN1} que {GN2} {Vintrans} {Vtrans}. |
-| Long, apparié | {GN1} que {GN2} {complément} {Vtrans} {Vintrans}. |
-| Long, non apparié | {GN1} que {GN2} {complément} {Vintrans} {Vtrans}. |
-| Témoin, apparié | {GN2} {Vtrans}. / {GN1} {Vintrans}. |
-| Témoin, non apparié | {GN2} {Vintrans}. / {GN1} {Vtrans}. |
+### Étape 5 : surprisal sur les 8 modèles récents
 
-### Étape 5 : reproduction des scores publiés
+**Entrée :** `data/work/items.jsonl` + les 8 modèles. **Sortie :** un fichier par modèle dans `results/raw_outputs/` (surprisal par token). Scripts : `src/scoring/surprisal_ar.py`, `src/scoring/surprisal_mlm.py`.
 
-But : vérifier que notre code de calcul donne les mêmes résultats que Bladier et al. avant de l'utiliser sur nos phrases. Cette étape porte sur **leurs** items, pas sur les nôtres.
+- [ ] Ne lancer cette étape qu'une fois l'étape 4 validée
+- [ ] Autorégressifs (Lucie, Gaperon, Qwen3, Gemma 3) : même script qu'à l'étape 4
+- [ ] Masqués (CamemBERTv2, ModernCamemBERT, EuroBERT, mmBERT) : script de pseudo-vraisemblance (ci-dessous)
+- [ ] Vérifier qu'il y a bien 56 phrases dans chaque fichier de sortie
 
-1. Prendre les 28 items de `center_embedding` du dépôt SyntaxGymFR (dans `data/raw/`).
-2. Calculer le surprisal avec le code de l'étape 7, en commençant par un modèle (par exemple Pagnol-XL).
-3. Appliquer leur formule d'accuracy (`evaluation_formulas.json` dans le dépôt).
-4. Comparer au score publié (91,07 % pour Pagnol-XL ; résultats dans `results_LLMs.ods`).
+```
+# modèle masqué : pseudo-vraisemblance
+pour chaque token i de la phrase:
+    entree = phrase avec le token i remplacé par tokenizer.mask_token
+    surprisal[i] = -log2( P(token_i | entree) )
+```
 
-Si l'écart est important, chercher d'abord la tokenisation, le token de début de séquence ou la quantification.
+### Étape 6 : analyse
 
-### Étape 6 : baselines n-gramme
+**Entrée :** `results/raw_outputs/`. **Sortie :** `results/tables/` et `results/figures/`. Scripts : `src/analysis/`.
 
-5-gramme avec lissage Kneser-Ney ([KenLM](https://github.com/kpu/kenlm)), entraîné séparément sur Wikipédia et sur le corpus des cinq auteurs. Rapporter le taux de mots hors vocabulaire de chaque corpus.
+- [ ] Tableau d'accuracy : une ligne par modèle (ancre + 8 modèles récents), avec intervalle de confiance de Wilson à 95 %
+- [ ] H1 : l'ancre retrouve le score publié (étape 4)
+- [ ] H2 : chaque modèle récent contre le score publié du modèle du papier le plus proche (même catégorie)
+- [ ] Comparer par catégorie (autorégressif / masqué, français / multilingue), sans classement fin
+- [ ] Si besoin, test exact de McNemar entre deux modèles sur les mêmes items
+- [ ] Indiquer quel écart d'accuracy est détectable avec 28 items
 
-**Sortie attendue** : pour chaque phrase, le surprisal en bits de chaque mot, un fichier par n-gramme dans `results/raw_outputs/`. Exemple pour « Le bijou que le voleur dérobe brille. » (valeurs fictives) : Le 3,2 ; bijou 11,4 ; que 5,0 ; le 2,1 ; voleur 9,6 ; dérobe 13,8 ; brille 12,3.
+---
 
-### Étape 7 : calcul du surprisal des 16 modèles
+## 5. Limites à discuter dans le rapport
 
-Chaque modèle lit les 960 phrases et donne, pour chaque token, sa « surprise » (surprisal) compte tenu de ce qui précède.
-
-| Famille | Modèles |
-|---|---|
-| Autorégressifs français (6) | gpt2-base-french, gpt2-finetuned-oscar-fr, fr-boris, gpt-fr-cased-small, Claire-7B-0.1, Pagnol-xl |
-| Autorégressifs multilingues (4) | xglm-4.5B, bloom-560m, Llama-3.1-8B, Mistral-7B-v0.1 |
-| Masqués français (3) | camembert-base, flaubert_large_cased, distilcamembert-base |
-| Masqués multilingues (3) | xlm-roberta-base, swissbert, mdeberta-v3-base |
-
-### Étape 8 : analyse et figures
-
-Les tableaux et figures sont produits par script depuis `raw_outputs/`, en deux temps.
-
-**8a. Mesures de base** : deux tableaux de même forme, avec 18 lignes (16 modèles et 2 n-grammes) et 9 colonnes (3 jeux × 3 structures), chaque cellule portant sur 40 paires.
-
-- **Tableau d'accuracy** (façon SyntaxGym, pour comparer à Bladier et al.) : proportion de lots où le modèle préfère la version appariée.
-- **Tableau d'effet d'ordre** : moyenne, sur les 40 lots, du surprisal du verbe en condition non appariée moins condition appariée, en bits, par verbe puis sommé.
-
-**8b. Comparaisons** (une fois les mesures de base calculées)
-
-- **H1** : effet d'ordre en jeu principal contre jeux de contrôle (fréquence faible mais juste, transitivité).
-- **H2** : critère à deux conditions de SyntaxGymFR contre design complet à six conditions.
-- **Premier verbe contre second verbe** : seul le second exige une dépendance à distance.
-- **Modèles mixtes** avec effet aléatoire par item, un par modèle de langue, avec comme covariables le nombre de tokens des verbes, l'animation et l'ambiguïté lexicale.
-- **Sensibilité** : effet minimal détectable avec 40 lots par jeu.
+- 28 items seulement : forte incertitude, résultats exploratoires.
+- Critère à deux conditions : un score élevé ne prouve pas une représentation syntaxique.
+- Modèles masqués : pseudo-vraisemblance moins comparable au surprisal autorégressif.
+- Quantification et choix de taille : peuvent modifier légèrement les scores.
+- Tailles hétérogènes entre familles (de 1B à 8B).
+- Identifiants et dates relevés le 15 décembre 2026 ; les dépôts Hugging Face peuvent évoluer, d'où l'épinglage des révisions (hash).
