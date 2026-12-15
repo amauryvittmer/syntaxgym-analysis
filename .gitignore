@@ -225,3 +225,4 @@ __marimo__/
 hf_cache/
 *.pyc
 .ipynb_checkpoints/
+.venv/
