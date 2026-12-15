@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+*.token
+hf_cache/
+*.pyc
+.ipynb_checkpoints/
