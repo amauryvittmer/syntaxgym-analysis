@@ -1,0 +1,43 @@
+# L'oral
+
+## Partie 1 : l'article (Bladier, Deulofeu, Nasr, LREC 2026)
+
+### Point 3 : prédictions vs résultats
+
+**Prédiction (appuyée sur la séance 4 du cours).**
+Les modèles accordent bien le verbe, mais se trompent davantage quand la structure devient plus complexe (mots intercalés, enchâssement). On s'attendait donc à de bons scores sur l'accord et à des difficultés sur les dépendances à longue distance et sur l'enchâssement central.
+
+**Résultats de l'article.**
+- Meilleur modèle : PAGnol-XL (86,10 % en moyenne).
+- Autorégressifs multilingues (Mistral-7B, Llama-3.1-8B, BLOOM-560m) : environ 80 %.
+- Modèles masqués plus faibles : 62,17 % (français), 57,29 % (multilingues).
+- Les dépendances à longue distance sont le circuit le plus difficile pour presque toutes les familles : conforme à la prédiction.
+- **Surprise** : le center embedding est bien réussi par les modèles autorégressifs (PAGnol-XL : 91,07 %), alors qu'il est difficile pour les humains. Les modèles masqués restent autour de 50 %.
+- Explication proposée par les auteurs : un « cheap trick » (la séquence « suit court » est plus fréquente que « court suit »), mais elle n'est pas testée dans l'article.
+
+### Point 4 : critiques de l'article
+
+1. Pas de comparaison avec des humains : le seul repère est le hasard (50 %).
+2. Les modèles diffèrent par la taille, les données et le budget de calcul : on ne peut pas attribuer les écarts à l'architecture ou à la langue d'entraînement (les auteurs le reconnaissent).
+3. Les items ont d'abord été générés avec ChatGPT, puis réécrits à la main ; pas d'accord inter-annotateurs calculé.
+4. Le vocabulaire du XIXe siècle a pu être vu pendant l'entraînement : risque de contamination.
+5. Peu d'items par suite de test.
+6. Le protocole est purement comportemental : on voit ce que le modèle préfère, pas pourquoi.
+
+## Partie 2 : notre expérience
+
+### Point 3 : prédictions
+
+Mesure clé : l'effet d'ordre = surprisal du verbe dans la phrase fausse moins surprisal dans la phrase correcte (en bits).
+
+- **H1** : si les modèles comprennent la structure, l'effet d'ordre reste positif dans les deux jeux de contrôle (fréquence faible mais juste, transitivité). S'il tombe près de 0 dans un contrôle, le modèle utilise un raccourci.
+- **H2** : le score de 91,07 % de SyntaxGymFR est trop optimiste ; il doit baisser avec nos six conditions.
+- Attendu aussi (d'après l'article) : modèles masqués proches du hasard en center embedding.
+
+### Point 4 : limites de notre expérience
+
+1. Pas de comparaison avec des humains, comme dans l'article.
+2. 40 lots par jeu : seuls des effets assez grands seront détectables.
+3. Seize modèles très différents (taille, données) : un écart ne s'explique pas par une seule cause.
+4. Lots proposés par un modèle de langue puis validés par des linguistes : biais possible dans le choix des paires.
+5. Expérience comportementale : elle montre ce que le modèle préfère, pas comment il fonctionne.
