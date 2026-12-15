@@ -1,7 +1,7 @@
 """Étape 4a : surprisal par région pour un modèle autorégressif.
 
 Usage (depuis la racine du dépôt) :
-    python src/scoring/surprisal_ar.py --model ID_HF --name NOM [--dtype fp32|fp16|bf16] [--4bit] [--limit N]
+    python src/scoring/surprisal_ar.py --model ID_HF --name NOM [--dtype fp32|fp16|bf16] [--4bit] [--trust-remote-code] [--limit N]
 
 Entrée  : data/work/items.jsonl (112 lignes)
 Sortie  : results/raw_outputs/NOM.jsonl (une ligne par phrase)
@@ -52,13 +52,15 @@ def main():
     ap.add_argument("--name", required=True, help="nom du fichier de sortie")
     ap.add_argument("--dtype", default="fp32", choices=["fp32", "fp16", "bf16"])
     ap.add_argument("--4bit", dest="q4", action="store_true", help="quantification 4 bits")
+    ap.add_argument("--trust-remote-code", dest="trc", action="store_true",
+                    help="nécessaire pour les modèles à code personnalisé (ex. pagnol-xl)")
     ap.add_argument("--limit", type=int, default=None, help="n'évaluer que les N premières lignes")
     args = ap.parse_args()
 
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
-    tok = AutoTokenizer.from_pretrained(args.model)
+    tok = AutoTokenizer.from_pretrained(args.model, trust_remote_code=args.trc)
     assert tok.is_fast, "tokenizer rapide requis (offsets des jetons)"
 
     kw = {}
@@ -69,7 +71,7 @@ def main():
         kw["device_map"] = "auto"
     else:
         kw["torch_dtype"] = {"fp32": torch.float32, "fp16": torch.float16, "bf16": torch.bfloat16}[args.dtype]
-    model = AutoModelForCausalLM.from_pretrained(args.model, **kw)
+    model = AutoModelForCausalLM.from_pretrained(args.model, trust_remote_code=args.trc, **kw)
     if not args.q4:
         model.to("cuda" if torch.cuda.is_available() else "cpu")
     model.eval()
