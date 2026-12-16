@@ -1,0 +1,17 @@
+ÉTAPES RESTANTES (8 LLMs, Colab T4 gratuit)
+
+Déjà fait : dépôt, items.jsonl (112 lignes), surprisal_ar.py testé sur l'ancre.
+
+1. Écrire src/analysis/accuracy.py : somme(verb1, verb2), réussite si plaus < implaus.
+2. Valider l'ancre pagnol-xl (lightonai/pagnol-xl, 1,5B) sur les 112 lignes : viser 96,43 % (c_emb_mod et c_emb).
+   Lancer avec --trust-remote-code (modèle à code personnalisé). Si ça ne charge pas : repli sur gpt2-base-french
+   (82,14 % / 78,57 %). Si l'écart est grand : vérifier BOS, tokenisation, précision (fp32), découpage en régions.
+3. Écrire src/scoring/surprisal_mlm.py (pseudo-vraisemblance) pour les 4 encodeurs ;
+   le tester sur camembert-base (25 % / 64,29 %) avant les autres.
+4. Tester le chargement des 8 modèles ; noter la révision (hash) de chacun dans models.json.
+   Gemma 3 : accepter la licence sur Hugging Face. Lucie-7B et Gaperon-8B : option --4bit.
+5. Lancer les 8 modèles un par un ; sorties sauvegardées sur Drive (results/raw_outputs/).
+6. Analyse : accuracy par test (c_emb, c_emb_mod) et sur 56, intervalles de Wilson,
+   comparaison au papier (McNemar).
+7. Corriger le README : 112 lignes, 1 comparaison par item, ancre pagnol-xl,
+   Lucie-7B conservée comme comparaison (déjà dans le papier), référence 96,43 % (Pagnol-XL).

@@ -1,0 +1,341 @@
+
+syntax_tests = [
+   {
+       "name": "agr:adj_noun",
+        "json_file": "../syntaxgymfr/data_json/agr_adj_noun.json",
+        "conditions": ["gram", "ungram_1", "ungram_2", "ungram_3"],
+         "target_region": [
+            ("gram", "6"),
+            ("ungram_1", "6"),
+            ("ungram_2", "6"),
+            ("ungram_3", "6")
+        ],
+        "formula": lambda s: 0.33 * int(s["gram"]["6"] < s["ungram_1"]["6"]) \
+                           + 0.33 * int(s["gram"]["6"] < s["ungram_2"]["6"]) \
+                           + 0.33 * int(s["gram"]["6"] < s["ungram_3"]["6"])
+    },
+      {
+    "name": "agr:spg",
+    "json_file": "../syntaxgymfr/data_json/agr_spg.json",
+    "conditions": ["match_masc", "mismatch_masc", "match_fem", "mismatch_fem"],
+    "target_region": [
+        ("match_masc", "7"),
+        ("mismatch_masc", "7"),
+        ("match_fem", "7"),
+        ("mismatch_fem", "7")
+    ],
+    "formula": lambda s: 0.5 * int(s["match_masc"]["7"] < s["mismatch_fem"]["7"]) \
+                       + 0.5 * int(s["match_fem"]["7"] < s["mismatch_masc"]["7"])
+},
+
+{
+    "name": "agr:spn",
+    "json_file": "../syntaxgymfr/data_json/agr_spn.json",
+    "conditions": ["match_sing", "mismatch_sing", "match_plural", "mismatch_plural"],
+    "target_region": [
+        ("match_sing", "7"),
+        ("mismatch_sing", "7"),
+        ("match_plural", "7"),
+        ("mismatch_plural", "7")
+    ],
+    "formula": lambda s: 0.5 * int(s["match_sing"]["7"] < s["mismatch_plural"]["7"]) \
+                       + 0.5 * int(s["match_plural"]["7"] < s["mismatch_sing"]["7"])
+},
+
+{
+    "name": "agr:agr_svn_orc",
+    "json_file": "../syntaxgymfr/data_json/agr_svn_obj-rel-clause.json",
+    "conditions": ["match_sing", "mismatch_sing", "match_plural", "mismatch_plural"],
+    "target_region": [
+        ("match_sing", "8"),
+        ("mismatch_sing", "8"),
+        ("match_plural", "8"),
+        ("mismatch_plural", "8")
+    ],
+    "formula": lambda s: 0.5 * int(s["match_sing"]["8"] < s["mismatch_plural"]["8"]) \
+                       + 0.5 * int(s["match_plural"]["8"] < s["mismatch_sing"]["8"])
+},
+
+{
+    "name": "agr:agr_svn_src",
+    "json_file": "../syntaxgymfr/data_json/agr_svn_suj-rel-clause.json",
+    "conditions": ["match_sing", "mismatch_sing", "match_plural", "mismatch_plural"],
+    "target_region": [
+        ("match_sing", "8"),
+        ("mismatch_sing", "8"),
+        ("match_plural", "8"),
+        ("mismatch_plural", "8")
+    ],
+    "formula": lambda s: 0.5 * int(s["match_sing"]["8"] < s["mismatch_plural"]["8"]) \
+                       + 0.5 * int(s["match_plural"]["8"] < s["mismatch_sing"]["8"])
+},
+
+{
+    "name": "agr:agr_svp",
+    "json_file": "../syntaxgymfr/data_json/agr_svp.json",
+    "conditions": ["match_p_first", "mismatch_p_first", "match_p_second", "mismatch_p_second"],
+    "target_region": [
+        ("match_p_first", "8"),
+        ("mismatch_p_first", "8"),
+        ("match_p_second", "8"),
+        ("mismatch_p_second", "")
+    ],
+    "formula": lambda s: 0.5 * int(s["match_p_first"]["8"] < s["mismatch_p_first"]["8"]) \
+                       + 0.5 * int(s["match_p_second"]["8"] < s["mismatch_p_second"]["8"])
+},
+    {
+    "name": "cemb:c_emb_mod",
+    "json_file": "../syntaxgymfr/data_json/center_embedding_pairs_w_modifier.json",
+    "conditions": ["plaus", "implaus"],
+    "target_region": [
+        ("plaus", "verb1"),
+        ("plaus", "verb2"),
+        ("implaus", "verb1"),
+        ("implaus", "verb2")
+    ],
+    "formula": lambda s: (s["plaus"]["verb1"] + s["plaus"]["verb2"]) < (s["implaus"]["verb1"] + s["implaus"]["verb2"])
+},
+
+{
+    "name": "cemb:c_emb",
+    "json_file": "../syntaxgymfr/data_json/center_embedding.json",
+    "conditions": ["plaus", "implaus"],
+    "target_region": [
+        ("plaus", "verb1"),
+        ("plaus", "verb2"),
+        ("implaus", "verb1"),
+        ("implaus", "verb2")
+    ],
+    "formula": lambda s: (s["plaus"]["verb1"] + s["plaus"]["verb2"]) < (s["implaus"]["verb1"] + s["implaus"]["verb2"])
+},
+   {
+    "name": "gss:gss-sub-pp",
+    "json_file": "../syntaxgymfr/data_json/gss-subordination-pp.json",
+    "conditions": ["sub_no-matrix", "sub_matrix", "no-sub_no-matrix", "no-sub_matrix"],
+    "target_region": [
+        ("sub_no-matrix", "main_clause"),
+        ("sub_matrix", "main_clause"),
+        ("no-sub_no-matrix", "main_clause"),
+        ("no-sub_matrix", "main_clause")
+    ],
+    "formula": lambda s: 0.5 * int(s["no-sub_no-matrix"]["main_clause"] < s["sub_no-matrix"]["main_clause"]) \
+                       + 0.5 * int(s["sub_matrix"]["main_clause"] < s["no-sub_matrix"]["main_clause"])
+},
+{
+    "name": "gss:gss-sub-subj-rc",
+    "json_file": "../syntaxgymfr/data_json/gss-subordination-subj-rel-clause.json",
+    "conditions": ["sub_no-matrix", "sub_matrix", "no-sub_no-matrix", "no-sub_matrix"],
+    "target_region": [
+        ("sub_no-matrix", "main_clause"),
+        ("sub_matrix", "main_clause"),
+        ("no-sub_no-matrix", "main_clause"),
+        ("no-sub_matrix", "main_clause")
+    ],
+    "formula": lambda s: 0.5 * int(s["no-sub_no-matrix"]["main_clause"] < s["sub_no-matrix"]["main_clause"]) \
+                       + 0.5 * int(s["sub_matrix"]["main_clause"] < s["no-sub_matrix"]["main_clause"])
+},
+
+{
+    "name": "gss:gss-sub-mod",
+    "json_file": "../syntaxgymfr/data_json/gss-subordination-w-mod.json",
+    "conditions": ["sub_no-matrix", "sub_matrix", "no-sub_no-matrix", "no-sub_matrix"],
+    "target_region": [
+        ("sub_no-matrix", "main_clause"),
+        ("sub_matrix", "main_clause"),
+        ("no-sub_no-matrix", "main_clause"),
+        ("no-sub_matrix", "main_clause")
+    ],
+    "formula": lambda s: 0.5 * int(s["no-sub_no-matrix"]["main_clause"] < s["sub_no-matrix"]["main_clause"]) \
+                       + 0.5 * int(s["sub_matrix"]["main_clause"] < s["no-sub_matrix"]["main_clause"])
+},
+
+{
+    "name": "gss:gss-sub",
+    "json_file": "../syntaxgymfr/data_json/gss-subordination.json",
+    "conditions": ["sub_no-matrix", "sub_matrix", "no-sub_no-matrix", "no-sub_matrix"],
+    "target_region": [
+        ("sub_no-matrix", "main_clause"),
+        ("sub_matrix", "main_clause"),
+        ("no-sub_no-matrix", "main_clause"),
+        ("no-sub_matrix", "main_clause")
+    ],
+    "formula": lambda s: 0.5 * int(s["no-sub_no-matrix"]["main_clause"] < s["sub_no-matrix"]["main_clause"]) \
+                       + 0.5 * int(s["sub_matrix"]["main_clause"] < s["no-sub_matrix"]["main_clause"])
+},
+
+   {
+    "name": "ldd:ldd-fg-hier",
+    "json_file": "../syntaxgymfr/data_json/ldd-filler-gap-hierarchy.json",
+    "conditions": ["what_subjgap", "what_nogap", "that_nogap", "that_subjgap"],
+    "target_region": [
+        ("what_subjgap", "dobj"),
+        ("what_nogap", "eval_gap"),
+        ("that_nogap", "eval_gap"),
+        ("that_subjgap", "dobj")
+    ],
+    "formula": lambda s: 0.5 * int(s["what_subjgap"]["dobj"] < s["that_subjgap"]["dobj"]) \
+                       + 0.5 * int(s["that_nogap"]["eval_gap"] < s["what_nogap"]["eval_gap"])
+},
+{
+    "name": "ldd:ldd-fg-3st",
+    "json_file": "../syntaxgymfr/data_json/ldd-filler-gap-3stembed.json",
+    "conditions": ["what_gap", "what_no-gap", "that_no-gap", "that_gap"],
+    "target_region": [
+        ("what_gap", "continuation"),
+        ("what_no-gap", "obj"),
+        ("that_no-gap", "obj"),
+        ("that_gap", "continuation")
+    ],
+    "formula": lambda s: 0.5 * int(s["what_gap"]["continuation"] < s["that_gap"]["continuation"]) \
+                       + 0.5 * int(s["that_no-gap"]["obj"] < s["what_no-gap"]["obj"])
+},
+
+
+    {
+    "name": "ldd:ldd-fg-obj",
+    "json_file": "../syntaxgymfr/data_json/ldd-filler-gap-obj-extraction.json",
+    "conditions": ["what_gap", "what_nogap", "that_nogap", "that_gap"],
+    "target_region": [
+        ("what_gap", "prep"),
+        ("what_nogap", "np2"),
+        ("that_nogap", "np2"),
+        ("that_gap", "prep"),
+        ("what_nogap", "prep"),
+        ("that_nogap", "prep"),
+    ],
+    "formula": lambda s: 0.5 * int(s["what_gap"]["prep"] < s["that_gap"]["prep"]) \
+                       + 0.5 * int(s["that_nogap"]["np2"] + s["that_nogap"]["prep"] < s["what_nogap"]["np2"]  + s["what_nogap"]["prep"])
+},
+
+{
+    "name": "ldd:ldd-fg-subj",
+    "json_file": "../syntaxgymfr/data_json/ldd-filler-gap-subj-extraction.json",
+    "conditions": ["what_gap", "what_nogap", "that_nogap", "that_gap"],
+    "target_region": [
+        ("what_gap", "np2"),
+        ("that_gap", "np2"),
+        ("what_nogap", "np1"),
+        ("that_nogap", "np1"),
+        ("what_nogap", "np2"),
+        ("that_nogap", "np2"),
+        ("what_nogap", "verb"),
+        ("that_nogap", "verb"),
+        ("what_gap", "verb"),
+        ("that_gap", "verb")
+    ],
+    "formula": lambda s: 0.5 * int(s["what_gap"]["np2"] + s["what_gap"]["verb"]  < s["that_gap"]["np2"] + s["that_gap"]["verb"]) \
+                       + 0.5 * int(s["that_nogap"]["np1"] + s["that_nogap"]["np2"] + s["that_nogap"]["verb"] < s["what_nogap"]["np1"] + s["what_nogap"]["np2"] +  s["what_nogap"]["verb"])
+},
+
+
+{
+    "name": "lcs:lcs_subj_wish",
+    "json_file": "../syntaxgymfr/data_json/licensing_subj_wish.json",
+    "conditions": ["wish_subj", "wish_no-subj", "no-wish_subj", "no-wish_no-subj"],
+    "target_region": [
+        ("wish_subj", "verb"),
+        ("wish_no-subj", "verb"),
+        ("no-wish_subj", "verb"),
+        ("no-wish_no-subj", "verb")
+    ],
+    "formula": lambda s: 0.5 * int(s["wish_subj"]["verb"] < s["no-wish_subj"]["verb"]) \
+                       + 0.5 * int(s["no-wish_no-subj"]["verb"] < s["wish_no-subj"]["verb"])
+},
+
+{
+    "name": "lcs:lcs-npi",
+    "json_file": "../syntaxgymfr/data_json/licensing-npi.json",
+    "conditions": ["neg_neg.npi", "neg_pos.npi", "pos_neg.npi", "pos_pos.npi"],
+    "target_region": [
+        ("neg_neg.npi", "npi"),
+        ("neg_pos.npi", "npi"),
+        ("pos_neg.npi", "npi"),
+        ("pos_pos.npi", "npi")
+    ],
+    "formula": lambda s: 0.5 * int(s["neg_neg.npi"]["npi"] < s["pos_neg.npi"]["npi"]) \
+                       + 0.5 * int(s["pos_pos.npi"]["npi"] < s["neg_pos.npi"]["npi"])
+}
+]
+
+
+unused_formulas = [
+
+{
+    "name": "agr:agr_svn",
+    "json_file": "../syntaxgymfr/data_json/agr_svn.json",
+    "conditions": ["match_sing", "mismatch_sing", "match_plural", "mismatch_plural"],
+    "target_region": [
+        ("match_sing", "3"),
+        ("mismatch_sing", "3"),
+        ("match_plural", "3"),
+        ("mismatch_plural", "3")
+    ],
+    "formula": lambda s: 0.5 * int(s["match_sing"]["3"] < s["mismatch_plural"]["3"]) \
+                       + 0.5 * int(s["match_plural"]["3"] < s["mismatch_sing"]["3"])
+},
+{
+    "name": "ldd:ldd-cleft-mod",
+    "json_file": "../syntaxgymfr/data_json/ldd-cleft-w-mods.json",
+    "conditions": ["vp_match", "vp_mismatch", "np_match", "np_mismatch"],
+    "target_region": [
+        ("vp_match", "Verb.1"),
+        ("vp_match", "matrix_v"),
+        ("vp_mismatch", "Verb.1"),
+        ("vp_mismatch", "matrix_v"),
+        ("np_match", "Verb.1"),
+        ("np_match", "matrix_v"),
+        ("np_mismatch", "Verb.1"),
+        ("np_mismatch", "matrix_v")
+    ],
+    "formula": lambda s: 0.5 * int(s["vp_match"]["Verb.1"] < s["vp_mismatch"]["Verb.1"]) \
+                       + 0.5 * int(s["np_match"]["matrix_v"] < s["np_mismatch"]["matrix_v"])
+},
+
+
+{
+    "name": "ldd:ldd-cleft",
+    "json_file": "../syntaxgymfr/data_json/ldd-cleft.json",
+    "conditions": ["vp_match", "vp_mismatch", "np_match", "np_mismatch"],
+    "target_region": [
+        ("vp_match", "Verb.1"),
+        ("vp_match", "matrix_v"),
+        ("vp_mismatch", "Verb.1"),
+        ("vp_mismatch", "matrix_v"),
+        ("np_match", "Verb.1"),
+        ("np_match", "matrix_v"),
+        ("np_mismatch", "Verb.1"),
+        ("np_mismatch", "matrix_v")
+    ],
+    "formula": lambda s: 0.5 * int(s["vp_match"]["Verb.1"] < s["vp_mismatch"]["Verb.1"]) \
+                       + 0.5 * int(s["np_match"]["matrix_v"] < s["np_mismatch"]["matrix_v"])
+},
+
+{
+    "name": "lcs_subj_neg_bel_mod",
+    "json_file": "../syntaxgymfr/data_json/licensing_subj_neg_belief-w-mod.json",
+    "conditions": ["neg_subj", "neg_ind", "pos_subj", "pos_ind"],
+    "target_region": [
+        ("neg_subj", "verb"),
+        ("neg_ind", "verb"),
+        ("pos_subj", "verb"),
+        ("pos_ind", "verb")
+    ],
+    "formula": lambda s: 0.5 * int(s["neg_subj"]["verb"] < s["pos_subj"]["verb"]) \
+                       + 0.5 * int(s["pos_ind"]["verb"] < s["neg_ind"]["verb"])
+},
+
+{
+    "name": "lcs_subj_neg_bel",
+    "json_file": "../syntaxgymfr/data_json/licensing_subj_neg_belief.json",
+    "conditions": ["neg_subj", "neg_ind", "pos_subj", "pos_ind"],
+    "target_region": [
+        ("neg_subj", "verb"),
+        ("neg_ind", "verb"),
+        ("pos_subj", "verb"),
+        ("pos_ind", "verb")
+    ],
+    "formula": lambda s: 0.5 * int(s["neg_subj"]["verb"] < s["pos_subj"]["verb"]) \
+                       + 0.5 * int(s["pos_ind"]["verb"] < s["neg_ind"]["verb"])
+},
+
+]

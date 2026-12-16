@@ -1,0 +1,14 @@
+{
+  "_note": "Renseigner 'revision' (hash du commit HF) au premier téléchargement.",
+  "models": [
+    {"name": "Lucie-7B",        "hf_id": "OpenLLM-France/Lucie-7B",          "type": "ar",  "lang": "fr",    "revision": null},
+    {"name": "Gaperon",         "hf_id": "almanach/Gaperon-1125-8B",         "type": "ar",  "lang": "fr",    "revision": null},
+    {"name": "Qwen3",           "hf_id": "Qwen/Qwen3-1.7B-Base",             "type": "ar",  "lang": "multi", "revision": null},
+    {"name": "Gemma 3",         "hf_id": "google/gemma-3-1b-pt",             "type": "ar",  "lang": "multi", "revision": null},
+    {"name": "CamemBERTv2",     "hf_id": "almanach/camembertv2-base",        "type": "mlm", "lang": "fr",    "revision": null},
+    {"name": "ModernCamemBERT", "hf_id": "almanach/moderncamembert-base",    "type": "mlm", "lang": "fr",    "revision": null},
+    {"name": "EuroBERT",        "hf_id": "EuroBERT/EuroBERT-210m",           "type": "mlm", "lang": "multi", "revision": null},
+    {"name": "mmBERT",          "hf_id": "jhu-clsp/mmBERT-base",             "type": "mlm", "lang": "multi", "revision": null}
+  ],
+  "anchor": null
+}

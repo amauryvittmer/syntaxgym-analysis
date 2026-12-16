@@ -1,0 +1,10 @@
+transformers
+torch
+accelerate
+bitsandbytes
+numpy
+pandas
+scipy
+statsmodels
+odfpy
+huggingface_hub
